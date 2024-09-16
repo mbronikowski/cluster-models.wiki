@@ -7,7 +7,7 @@ The project wiki is the primary database of the project. The primary goal of the
 | Cluster | RA (hh:mm:ss) | DEC (dd:mm:ss) | Redshift | Other names | Comments |
 |-----------|-----------|-----------|-----------|-----------|-----------| 
 | [Abell 2744](Abell-2744) | 00:14:21.16 | -30:23:52.4 | 0.306 | | |
-| [ACT-CL J0102-4915](ACT-CL-J0102-4915) | 01:02:52.50 | -49:14:58.0 | 0.870 | El Gordo | |
+| [ACT-CL J0102-4915](ACT-CL-J0102-4915) | 01:02:52.50 | -49:14:58.0 | 0.870 | El Gordo, SPT-CL J0102-4915 | |
 
 ## Useful links
 
