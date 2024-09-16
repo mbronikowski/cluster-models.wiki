@@ -14,9 +14,6 @@
 | **Alternate names**    | Other names found in literature |
 | **NED entry**   | (Link) |
 | **Telescope images**  | Links to databases of images from HST, JWST etc |
-| **Release Date**  | YYYY-MM-DD |
-| **Last Update**   | YYYY-MM-DD |
-| **Status**        | Active / In Development / Deprecated |
 
 ---
 
