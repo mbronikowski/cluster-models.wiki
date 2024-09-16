@@ -11,4 +11,4 @@ The project wiki is the primary database of the project. The primary goal of the
 
 ## Additional pages
 
-[Page templates](Page-templates)
+[Page templates](_Page-templates)
