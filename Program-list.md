@@ -1,6 +1,8 @@
-## List of cluster observing and modeling efforts and programs' webpages
+This is a list of cluster observing and modeling efforts and programs' webpages.
 
 _Please add your program here if you do not see it listed._
+
+---
 
 [CLASH-VLT](https://sites.google.com/site/vltclashpublic/home), with lens models available [here](https://www.fe.infn.it/astro/lensing/)
 
