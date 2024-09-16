@@ -8,7 +8,10 @@ The project wiki is the primary database of the project. The primary goal of the
 |-----------|-----------|-----------|-----------|-----------| 
 | [Abell 2744](Abell-2744) | 00:14:21.16 | -30:23:52.4 | | |
 
+## Useful links
 
-## Additional pages
+## Other pages
+
+[Cluster modeling program list](Program list) - A list of programs related to cluster modelling and observations
 
 [Page templates](_Page-templates)
