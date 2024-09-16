@@ -6,7 +6,7 @@ The project wiki is the primary database of the project. The primary goal of the
 
 | Cluster | RA (hh:mm:ss) | DEC (dd:mm:ss) | Other names | Comments |
 |-----------|-----------|-----------|-----------|-----------| 
-| [Abell 2744](Abell-2744) | 00:14:19.51 | -30:23:19.18 | | |
+| [Abell 2744](Abell-2744) | 00:14:21.16 | -30:23:52.4 | | |
 
 
 ## Additional pages
