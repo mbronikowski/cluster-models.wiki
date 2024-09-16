@@ -12,7 +12,7 @@
 | **DEC**       | dd:mm:ss.ss |
 | **Redshift** | 0.00 |
 | **Alternate names**    | Other names found in literature |
-| **NED entry**   | (Link) |
+| **Online database links**   | (Link) |
 | **Telescope images**  | Links to databases of images from HST, JWST etc |
 
 ---
