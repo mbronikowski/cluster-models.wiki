@@ -33,9 +33,9 @@ Publication by Example et al. (2022) (link to NASA ADS). Model publicly availabl
 ## Example 3
 Publication by Example et al. (2021) (link to NASA ADS). Model available upon reasonable request to the authors; contact info: [firstname.lastname@example.com](mailto:firstname.lastname@example.com). 
 
-## Additional information
+# Additional information
 
 Additional information of interest, such as known strongly lensed SNe discovered in this cluster, ongoing scientific efforts etc.
 
-## Comments & Discussion
+# Comments & Discussion
 
