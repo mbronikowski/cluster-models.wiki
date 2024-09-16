@@ -12,6 +12,6 @@ The project wiki is the primary database of the project. The primary goal of the
 
 ## Other pages
 
-[Cluster modeling program list](Program list) - A list of programs related to cluster modelling and observations
+[Cluster modeling program list](Program-list) - A list of programs related to cluster modelling and observations
 
 [Page templates](_Page-templates)
