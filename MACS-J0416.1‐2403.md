@@ -1,0 +1,60 @@
+# MACS J0416.1-2403
+
+![image](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Color_image_of_galaxy_cluster_MCS_J0416.1%E2%80%932403.jpg/624px-Color_image_of_galaxy_cluster_MCS_J0416.1%E2%80%932403.jpg)
+
+Image sourced from [Wikimedia](https://commons.wikimedia.org/wiki/File:Color_image_of_galaxy_cluster_MCS_J0416.1%E2%80%932403.jpg), originally from [spacetelescope.org](http://www.spacetelescope.org/images/heic1416a/). Credit: Mathilde Jauzac, ESA/Hubble, NASA, HST Frontier Fields 
+
+---
+
+
+| **Quick Information**    |  |
+|-------------------|--|
+| **Cluster Name**  | MACS J0416.1-2403 |
+| **RA**       | 04:16:08.80 |
+| **DEC**       | -24:04:14.0 |
+| **Redshift** | 0.400 |
+| **Alternate names**    |  |
+| **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=MACS+J0416.1-2403), [SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=MACS+J0416.1-2403) |
+| **Telescope images**  |  |
+
+---
+
+# Publications and models
+1. [Bergamini et al. (2023)](#bergamini-et-al-2023)
+2. [Bergamini et al. (2021)](#bergamini-et-al-2021)
+3. [Richard et al. (2021)](#richard-et-al-2021)
+4. [Bergamini et al. (2019)](#bergamini-et-al-2019)
+5. [Bonamigo et al. (2018)](bonamigo-et-al-2018)
+6. [Caminha et al. (2017)](caminha-et-al-2017)
+7. [Hubble Frontier Fields](hubble-frontier-fields)
+
+---
+
+## Bergamini et al. (2023)
+Lens model by [Bergamini et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023A%26A...674A..79B/abstract), model available for download [here](https://www.fe.infn.it/astro/lensing/M0416_Bergamini22/). Incorporates MUSE/VLT data.
+
+## Bergamini et al. (2021)
+Lens model by [Bergamini et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021A%26A...645A.140B/abstract), model available for download [here](https://www.fe.infn.it/astro/lensing/M0416_Bergamini20/). Superseded by the model listed above.
+
+## Richard et al. (2021)
+This pre-_JWST_ model by [Richard et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021A%26A...646A..83R/abstract) is based on MUSE observations of the cluster. Model available [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/models/MACS0416/); project page [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/).
+
+## Bergamini et al. (2019)
+Lens model by [Bergamini et al. (2019)](https://ui.adsabs.harvard.edu/abs/2019A%26A...631A.130B/abstract), model available for download [here](https://www.fe.infn.it/astro/lensing/M0416_Bergamini19/). Superseded by the models listed above.
+
+## Bonamigo et al. (2018)
+Lens model by [Bonamigo et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018ApJ...864...98B/abstract), model available for download [here](https://www.fe.infn.it/astro/lensing/M0416_Bonamigo18/). 
+
+## Caminha et al. (2017)
+Lens model by [Caminha et al. (2017)](https://ui.adsabs.harvard.edu/abs/2017A%26A...600A..90C/abstract), model available for download [here](https://www.fe.infn.it/astro/lensing/M0416_Caminha16/).
+
+## Hubble Frontier Fields
+The cluster was observed as part of the Hubble Frontier Fields (HFF) program. Program website [here](https://outerspace.stsci.edu/display/HPR/HST+Frontier+Fields), MAST webpage [here](https://archive.stsci.edu/prepds/frontier/). Models available [here](https://archive.stsci.edu/pub/hlsp/frontier/macs0416/models/), acknowledgement information [here](https://archive.stsci.edu/prepds/frontier/lensmodels/).
+
+
+# Additional information
+
+
+
+# Comments & Discussion
+
