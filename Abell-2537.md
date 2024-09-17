@@ -8,7 +8,7 @@
 | **RA**       | 23:08:22.23 |
 | **DEC**       | -02:11:31.8 |
 | **Redshift** | 0.297 |
-| **Alternate names**    | PLCKESZ G006.78+30.46; MAXI J1615-058; XSS J16159-0604; PLCK G006.8+30.5 |
+| **Alternate names**    | ZwCl 2305.9-0229; ACT-CL J2308.3-0211; MCXC J2308.3-0211; PSZ2 G073.82-54.92 |
 | **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=Abell+2537), [SIMBAD](http://simbad.u-strasbg.fr/simbad/sim-id?Ident=ABELL+2537) |
 | **Telescope images**  | Links to databases of images from HST, JWST etc |
 
