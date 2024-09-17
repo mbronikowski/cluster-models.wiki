@@ -10,6 +10,7 @@ The project wiki is the primary database of the project. The primary goal of the
 | [Abell 2744](Abell-2744) | 00:14:21.16 | -30:23:52.4 | 0.306 | | |
 | [ACT-CL J0102-4915](ACT‐CL-J0102‐4915) | 01:02:52.50 | -49:14:58.0 | 0.870 | El Gordo, SPT-CL J0102-4915 | |
 | [MACS J0416.1-2403](MACS-J0416.1‐2403) | 04:16:08.80 | -24:04:14.0 | 0.400 | | |
+| [MACS J1206.2-0847](MACS-J1206.2-0847) | 12:06:11.97 | -08:48:00.0 | 0.440 | MCXC J1206.2-0848; PSZ2 G284.41+52.45; PLCKESZ G284.46+52.43; PSZ1 0984 | |
 
 ## Useful links
 
