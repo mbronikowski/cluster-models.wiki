@@ -1,5 +1,3 @@
-# Abell 370
-
 ![obraz](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Gravitational_lensing_in_the_galaxy_cluster_Abell_370_%28captured_by_the_Hubble_Space_Telescope%29.jpg/727px-Gravitational_lensing_in_the_galaxy_cluster_Abell_370_%28captured_by_the_Hubble_Space_Telescope%29.jpg)
 
 Image from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gravitational_lensing_in_the_galaxy_cluster_Abell_370_(captured_by_the_Hubble_Space_Telescope).jpg), which sourced from [spacetelescope.org](http://www.spacetelescope.org/images/heic0910b/);  Credit to NASA, ESA, the Hubble SM4 ERO Team and ST-ECF.
