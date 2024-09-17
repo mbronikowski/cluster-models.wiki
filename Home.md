@@ -6,10 +6,10 @@ The project wiki is the primary database of the project. The primary goal of the
 
 | Cluster | RA (hh:mm:ss) | DEC (dd:mm:ss) | Redshift | Other names | Comments |
 |-----------|-----------|-----------|-----------|-----------|-----------| 
-| [Abell 370](Abell-370) | 02:39:53.12 | -01:34:56.0 | 0.375 | ACT-CL J0239-0134 | Known archival multiply-imaged SN |
-| [Abell 2744](Abell-2744) | 00:14:21.16 | -30:23:52.4 | 0.306 | | |
+| [Abell 370](Abell-370) | 02:39:53.12 | -01:34:56.0 | 0.375 | NSCS J023955-013321; ZwCl 0237.2-0146; WHL J023953.1-013456; ACT-CL J0239-0134 | Known archival multiply-imaged SN |
+| [Abell 2744](Abell-2744) | 00:14:21.16 | -30:23:52.4 | 0.306 | AM 0011-303; MACS J0014.3-3022; AC 118; MCXC J0014.3-3023 | |
 | [ACT-CL J0102-4915](ACT‐CL-J0102‐4915) | 01:02:52.50 | -49:14:58.0 | 0.870 | El Gordo, SPT-CL J0102-4915 | |
-| [MACS J0416.1-2403](MACS-J0416.1‐2403) | 04:16:08.80 | -24:04:14.0 | 0.400 | | |
+| [MACS J0416.1-2403](MACS-J0416.1‐2403) | 04:16:08.80 | -24:04:14.0 | 0.400 | PSZ2 G221.06-44.05; PSZ2 0993; 1RXS J041609.9-240358 | |
 | [MACS J1206.2-0847](MACS-J1206.2-0847) | 12:06:11.97 | -08:48:00.0 | 0.440 | MCXC J1206.2-0848; PSZ2 G284.41+52.45; PLCKESZ G284.46+52.43; PSZ1 0984 | |
 
 ## Useful links
