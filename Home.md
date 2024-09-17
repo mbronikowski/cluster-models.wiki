@@ -14,6 +14,7 @@ The project wiki is the primary database of the project. The primary goal of the
 | [MACS J0416.1-2403](MACS-J0416.1‐2403) | 04:16:08.80 | -24:04:14.0 | 0.400 | PSZ2 G221.06-44.05; PSZ2 0993; 1RXS J041609.9-240358 | |
 | [MACS J1149.5+2223](MACS-J1149.5-2223) | 11:49:35.09 | +22:24:10.9 | 0.536 | WHL J114936.9+222347; MCXC J1149.5+2224; RM J114935.7+222354.6 | 
 | [MACS J1206.2-0847](MACS-J1206.2-0847) | 12:06:11.97 | -08:48:00.0 | 0.440 | MCXC J1206.2-0848; PSZ2 G284.41+52.45; PLCKESZ G284.46+52.43; PSZ1 0984 | Hosted the multiply-imaged [supernova Refsdal](https://ui.adsabs.harvard.edu/abs/2015Sci...347.1123K/abstract) |
+| [SMACS J0723.3-7327](SMACS-J0723.3‐7327) | 07:23:13.30 | -73:27:25.2 | 0.388 | PLCKESZ G284.99-23.70, PLCK G285.0-23.7 | |
 
 ## Useful links
 
