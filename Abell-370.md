@@ -11,7 +11,7 @@ Image from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gravitati
 | **RA**       | 02:39:53.12 |
 | **DEC**       | -01:34:56.0 |
 | **Redshift** | 0.375 |
-| **Alternate names**    | ACT-CL J0239-0134 |
+| **Alternate names**    | NSCS J023955-013321; ZwCl 0237.2-0146; WHL J023953.1-013456; ACT-CL J0239-0134 |
 | **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=Abell+370), [SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=ABELL+0370) |
 | **Telescope images**  |  |
 
