@@ -1,0 +1,44 @@
+# Abell 370
+
+![obraz](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Gravitational_lensing_in_the_galaxy_cluster_Abell_370_%28captured_by_the_Hubble_Space_Telescope%29.jpg/727px-Gravitational_lensing_in_the_galaxy_cluster_Abell_370_%28captured_by_the_Hubble_Space_Telescope%29.jpg)
+
+Image from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gravitational_lensing_in_the_galaxy_cluster_Abell_370_(captured_by_the_Hubble_Space_Telescope).jpg), which sourced from [spacetelescope.org](http://www.spacetelescope.org/images/heic0910b/);  Credit to NASA, ESA, the Hubble SM4 ERO Team and ST-ECF.
+
+---
+
+
+| **Quick Information**    |  |
+|-------------------|--|
+| **Cluster Name**  | Abell 370 |
+| **RA**       | 02:39:53.12 |
+| **DEC**       | -01:34:56.0 |
+| **Redshift** | 0.375 |
+| **Alternate names**    | ACT-CL J0239-0134 |
+| **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=Abell+370), [SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=ABELL+0370) |
+| **Telescope images**  |  |
+
+---
+
+# Publications and models
+1. [Niemiec et al. (2023)](niemiec-et-al-2023)
+2. [Richard et al. (2021)](richard-et-al-2021)
+3. [Hubble Frontier Fields](#hubble-frontier-fields)
+
+---
+## Niemiec et al. (2023)
+Model by [Niemiec et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023MNRAS.524.2883N/abstract) based on observations from the Beyond Ultra-deep Frontier Fields And Legacy Observations (BUFFALO) program (program page [here](https://buffalo.ipac.caltech.edu/); MAST webpage [here](https://archive.stsci.edu/hlsp/buffalo)). Lens model for Abell 370 is available for direct download using the curl shell script [here](https://archive.stsci.edu/hlsps/buffalo/download_scripts/hlsp_buffalo_hst_multi_abell370_multi_v1.0_catalogs-download.sh), as described on the MAST webpage of the program.
+
+## Richard et al. (2021)
+This pre-_JWST_ model by [Richard et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021A%26A...646A..83R/abstract) is based on MUSE observations of the cluster. Model available [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/models/A370/); project page [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/).
+
+## Hubble Frontier Fields
+The cluster was observed as part of the [Hubble Frontier Fields](https://outerspace.stsci.edu/display/HPR/HST+Frontier+Fields) program. Program data products available [here](https://archive.stsci.edu/prepds/frontier/); models available [here](https://archive.stsci.edu/pub/hlsp/frontier/abell370/models/); acknowledgement information [here](https://archive.stsci.edu/prepds/frontier/lensmodels/).
+
+
+
+# Additional information
+
+An archival multiply-imaged supernova in _Hubble Space Telescope_ images lensed by Abell 370 was described by [Wenlei et al. (2022)](https://ui.adsabs.harvard.edu/abs/2022Natur.611..256C/abstract).
+
+# Comments & Discussion
+
