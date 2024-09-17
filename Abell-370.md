@@ -24,7 +24,7 @@ Image from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gravitati
 
 ---
 ## Niemiec et al. (2023)
-Model by [Niemiec et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023MNRAS.524.2883N/abstract) based on observations from the Beyond Ultra-deep Frontier Fields And Legacy Observations (BUFFALO) program (program page [here](https://buffalo.ipac.caltech.edu/); MAST webpage [here](https://archive.stsci.edu/hlsp/buffalo)). Lens model for Abell 370 is available for direct download using the curl shell script [here](https://archive.stsci.edu/hlsps/buffalo/download_scripts/hlsp_buffalo_hst_multi_abell370_multi_v1.0_catalogs-download.sh), as described on the MAST webpage of the program.
+Model by [Niemiec et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023MNRAS.524.2883N/abstract) based on observations from the Beyond Ultra-deep Frontier Fields And Legacy Observations (BUFFALO) program (program page [here](https://buffalo.ipac.caltech.edu/); MAST webpage [here](https://archive.stsci.edu/hlsp/buffalo)). Lens models for Abell 370 are available for direct download using the curl shell script [here](https://archive.stsci.edu/hlsps/buffalo/download_scripts/hlsp_buffalo_hst_multi_abell370_multi_v1.0_catalogs-download.sh). Curl scripts for individual model types are also available on the MAST webpage.
 
 ## Richard et al. (2021)
 This pre-_JWST_ model by [Richard et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021A%26A...646A..83R/abstract) is based on MUSE observations of the cluster. Model available [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/models/A370/); project page [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/).
