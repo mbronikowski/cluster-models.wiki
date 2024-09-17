@@ -1,5 +1,3 @@
-# Abell 2744
-
 ![image](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Swimming_in_Sculptor.jpg/626px-Swimming_in_Sculptor.jpg)
 
 Image sourced from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Swimming_in_Sculptor.jpg).
