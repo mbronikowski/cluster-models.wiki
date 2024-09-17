@@ -1,5 +1,3 @@
-# MACS J0416.1-2403
-
 ![image](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Color_image_of_galaxy_cluster_MCS_J0416.1%E2%80%932403.jpg/624px-Color_image_of_galaxy_cluster_MCS_J0416.1%E2%80%932403.jpg)
 
 Image sourced from [Wikimedia](https://commons.wikimedia.org/wiki/File:Color_image_of_galaxy_cluster_MCS_J0416.1%E2%80%932403.jpg), originally from [spacetelescope.org](http://www.spacetelescope.org/images/heic1416a/). Credit: Mathilde Jauzac, ESA/Hubble, NASA, HST Frontier Fields 
