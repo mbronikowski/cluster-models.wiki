@@ -1,5 +1,3 @@
-# Cluster name
-
 [Optional: embedded cluster picture. Keep it sufficiently small to limit page size]
 
 ---
