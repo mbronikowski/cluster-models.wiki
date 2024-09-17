@@ -11,7 +11,7 @@ Image sourced from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:S
 | **RA**       | 00:14:21.16 |
 | **DEC**       | -30:23:52.4 |
 | **Redshift** | 0.306 |
-| **Alternate names**    |  |
+| **Alternate names**    | AM 0011-303; MACS J0014.3-3022; AC 118; MCXC J0014.3-3023 |
 | **Online database links**   | [NED](http://ned.ipac.caltech.edu/uri/NED::ByName/ABELL%202744); [SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=ABELL+2744); |
 | **Telescope images**  | |
 
