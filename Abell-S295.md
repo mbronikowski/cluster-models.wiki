@@ -5,7 +5,7 @@
 |-------------------|--|
 | **Cluster Name**  | Abell S295 |
 | **RA**       | 02:45:29.09 |
-| **DEC**       | -53d01m25.3 |
+| **DEC**       | -53:01:25.3 |
 | **Redshift** | 0.300 |
 | **Alternate names**    | SPT-CL J0245-5302; ACT-CL J0245.5-5302 |
 | **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=Abell+S295), [SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=ABELL+S295) |
