@@ -16,7 +16,6 @@
 ---
 
 # Publications and models
-1. # Publications and models
 1. [Reionization Lensing Cluster Survey (RELICS)](#Reionization-Lensing-Cluster-Survey-RELICS)
 
 ---
