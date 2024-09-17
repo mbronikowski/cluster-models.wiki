@@ -11,7 +11,7 @@ Image sourced from [Wikimedia](https://commons.wikimedia.org/wiki/File:Color_ima
 | **RA**       | 04:16:08.80 |
 | **DEC**       | -24:04:14.0 |
 | **Redshift** | 0.400 |
-| **Alternate names**    |  |
+| **Alternate names**    | PSZ2 G221.06-44.05; PSZ2 0993; 1RXS J041609.9-240358 |
 | **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=MACS+J0416.1-2403), [SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=MACS+J0416.1-2403) |
 | **Telescope images**  |  |
 
