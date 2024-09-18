@@ -28,6 +28,7 @@ The project wiki is the primary database of the project. The primary goal of the
 | [MACS J1206.2-0847](MACS-J1206.2‐0847) | 12:06:11.97 | -08:48:00.0 | 0.440 | MCXC J1206.2-0848; PSZ2 G284.41+52.45; PLCKESZ G284.46+52.43; PSZ1 0984 |  |
 | [MACS J0138.0-2155](MACS-J0138.0‐2155) | 01:38:00.0 | -21:55:00 | 0.338 | | Hosted two multiply imaged supernovae: ["SN Requiem"](https://ui.adsabs.harvard.edu/abs/2021NatAs...5.1118R/abstract) and ["SN Encore"](https://ui.adsabs.harvard.edu/abs/2024ApJ...967L..37P/abstract) |
 | [SMACS J0723.3-7327](SMACS-J0723.3‐7327) | 07:23:13.30 | -73:27:25.2 | 0.388 | PLCKESZ G284.99-23.70, PLCK G285.0-23.7 | |
+| [PLCK G165.7+67.0](PLCK-G165.7-67.0) | 11:27:14.50 | +42:28:25.0 | 0.351 | | Hosted the multiply-imaged supernova ["SN H0pe"](https://ui.adsabs.harvard.edu/abs/2024ApJ...961..171F/abstract). |
 | [RX J0152.7-1357](RX-J0152.7‐1357) | 01:52:41.00 | -13:57:45.0 | 0.836 | WARP J0152.7-1357; ACT-CL J0152.7-1357; CL J0152.7-1357 | |
 
 ## Useful links
