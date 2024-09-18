@@ -5,7 +5,7 @@
 |-------------------|--|
 | **Cluster Name**  | MACS J0417.5-1154 |
 | **RA**       | 04:17:34.80 |
-| **DEC**       | -11:54;35.0 |
+| **DEC**       | -11:54:35.0 |
 | **Redshift** | 0.443 |
 | **Alternate names**    | ACT-CL J0417.5-1154; MCXC J0417.5-1154; RBS 0531; PSZ1 G205.94-39.46 |
 | **Online database links**   | [NED](http://ned.ipac.caltech.edu/byname?objname=MACS+J0417.5-1154), [SIMBAD](http://simbad.u-strasbg.fr/simbad/sim-id?Ident=MACS+J0417.5-1154)  |
