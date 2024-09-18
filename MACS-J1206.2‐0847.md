@@ -13,7 +13,7 @@ Image source: [esahubble.org](https://esahubble.org/images/heic1115a/). NASA, ES
 | **Redshift** | 0.440 |
 | **Alternate names**    | MCXC J1206.2-0848; PSZ2 G284.41+52.45; PLCKESZ G284.46+52.43; PSZ1 0984 |
 | **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=MACS+J1206.2-0847), [SIMBAD](http://simbad.u-strasbg.fr/simbad/sim-id?Ident=MACS+J1206.2-0847) |
-| **Telescope images**  | Links to databases of images from HST, JWST etc |
+| **Telescope images**  |  |
 
 ---
 
