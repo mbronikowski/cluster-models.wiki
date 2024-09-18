@@ -21,13 +21,13 @@ The project wiki is the primary database of the project. The primary goal of the
 | [ACT-CL J0102-4915](ACT‐CL-J0102‐4915) | 01:02:52.50 | -49:14:58.0 | 0.870 | **El Gordo**, SPT-CL J0102-4915 | |
 | [MACS J0025.4-1222](MACS-J0025.4‐1222) | 00:25:29.38 | -12:22:37.1 | 0.584 | CDGS 37; ACT-CL J0025.4-1222; MCXC J0025.4-1222 | |
 | [MACS J0035.4‐2015](MACS-J0035.4‐2015) | 00:35:26.16 | -20:15:44.3 | 0.352 | WHL J003526.2-201544; SPT-CL J0035-2015; ACT-CL J0035.4-2015; MCXC J0035.4-2015 | |
+| [MACS J0138.0-2155](MACS-J0138.0‐2155) | 01:38:00.0 | -21:55:00 | 0.338 | | Hosted two multiply imaged supernovae: ["SN Requiem"](https://ui.adsabs.harvard.edu/abs/2021NatAs...5.1118R/abstract) and ["SN Encore"](https://ui.adsabs.harvard.edu/abs/2024ApJ...967L..37P/abstract) |
 | [MACS J0159.8‐0849](MACS-J0159.8‐0849) | 01:59:49.33 | -08:49:58.9 | 0.405 | CDGS 21; WHL J015949.3-084959; MCXC J0159.8-0850; PSZRX G167.59-65.58 | |
 | [MACS J0257.1-2325](MACS-J0257.1‐2325) | 02:57:09.15 | -23:26:05.8 | 0.505 | MCXC J0257.1-2326; 1RXS J025709.6-232549; ACT-CL J0257.1-2325 | |
 | [MACS J0308.9+2645](MACS-J0308.9-2645) | 03:08:55.58 | +26:45:46.0 | 0.356 | MCXC J0308.9+2645; PSZ1 G157.32-26.77 | |
 | [MACS J0416.1-2403](MACS-J0416.1‐2403) | 04:16:08.80 | -24:04:14.0 | 0.400 | PSZ2 G221.06-44.05; PSZ2 0993; 1RXS J041609.9-240358 | |
 | [MACS J1149.5+2223](MACS-J1149.5-2223) | 11:49:35.09 | +22:24:10.9 | 0.536 | WHL J114936.9+222347; MCXC J1149.5+2224; RM J114935.7+222354.6 | Hosted the multiply-imaged [supernova Refsdal](https://ui.adsabs.harvard.edu/abs/2015Sci...347.1123K/abstract) |
 | [MACS J1206.2-0847](MACS-J1206.2‐0847) | 12:06:11.97 | -08:48:00.0 | 0.440 | MCXC J1206.2-0848; PSZ2 G284.41+52.45; PLCKESZ G284.46+52.43; PSZ1 0984 |  |
-| [MACS J0138.0-2155](MACS-J0138.0‐2155) | 01:38:00.0 | -21:55:00 | 0.338 | | Hosted two multiply imaged supernovae: ["SN Requiem"](https://ui.adsabs.harvard.edu/abs/2021NatAs...5.1118R/abstract) and ["SN Encore"](https://ui.adsabs.harvard.edu/abs/2024ApJ...967L..37P/abstract) |
 | [SMACS J0723.3-7327](SMACS-J0723.3‐7327) | 07:23:13.30 | -73:27:25.2 | 0.388 | PLCKESZ G284.99-23.70, PLCK G285.0-23.7 | |
 | [PLCK G165.7+67.0](PLCK-G165.7-67.0) | 11:27:14.50 | +42:28:25.0 | 0.351 | | Hosted the multiply-imaged supernova ["SN H0pe"](https://ui.adsabs.harvard.edu/abs/2024ApJ...961..171F/abstract). |
 | [RX J0152.7-1357](RX-J0152.7‐1357) | 01:52:41.00 | -13:57:45.0 | 0.836 | WARP J0152.7-1357; ACT-CL J0152.7-1357; CL J0152.7-1357 | |
