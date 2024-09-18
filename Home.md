@@ -31,6 +31,7 @@ The project wiki is the primary database of the project. The primary goal of the
 | [MACS J1149.5+2223](MACS-J1149.5-2223) | 11:49:35.09 | +22:24:10.9 | 0.536 | WHL J114936.9+222347; MCXC J1149.5+2224; RM J114935.7+222354.6 | Hosted the multiply-imaged [supernova Refsdal](https://ui.adsabs.harvard.edu/abs/2015Sci...347.1123K/abstract) |
 | [MACS J1206.2-0847](MACS-J1206.2‐0847) | 12:06:11.97 | -08:48:00.0 | 0.440 | MCXC J1206.2-0848; PSZ2 G284.41+52.45; PLCKESZ G284.46+52.43; PSZ1 0984 |  |
 | [SMACS J0723.3-7327](SMACS-J0723.3‐7327) | 07:23:13.30 | -73:27:25.2 | 0.388 | PLCKESZ G284.99-23.70, PLCK G285.0-23.7 | |
+| [MS1008.1-1224](MS1008.1‐1224) | 10:10:31.76 | -12:40:05.4 | 0.301 | MCXC J1010.5-1239; ClG 1008-12 | |
 | [PLCK G165.7+67.0](PLCK-G165.7-67.0) | 11:27:14.50 | +42:28:25.0 | 0.351 | | Hosted the multiply-imaged supernova ["SN H0pe"](https://ui.adsabs.harvard.edu/abs/2024ApJ...961..171F/abstract). |
 | [RX J0152.7-1357](RX-J0152.7‐1357) | 01:52:41.00 | -13:57:45.0 | 0.836 | WARP J0152.7-1357; ACT-CL J0152.7-1357; CL J0152.7-1357 | |
 
