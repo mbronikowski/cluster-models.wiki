@@ -19,6 +19,7 @@ The project wiki is the primary database of the project. The primary goal of the
 | [Abell S295](Abell-S295) | 02:45:29.09 | -53d01m25.3 | 0.300 | SPT-CL J0245-5302; ACT-CL J0245.5-5302 | |
 | [Abell S1063](Abell-S1063) | 22:48:45.76 | -44:31:36.8 | 0.370 | **RXC J2248.7−4431**; SPT-CL J2248-4431; MCXC J2248.7-4431; RBS 1898; PSZ1 G349.46-59.92 | |
 | [ACT-CL J0102-4915](ACT‐CL-J0102‐4915) | 01:02:52.50 | -49:14:58.0 | 0.870 | **El Gordo**, SPT-CL J0102-4915 | |
+| [CL0024+1654](CL0024-1654) | 00:26:35.70 | +17:09:46.0 | 0.394 | WHL J002635.7+170943 | |
 | [MACS J0025.4-1222](MACS-J0025.4‐1222) | 00:25:29.38 | -12:22:37.1 | 0.584 | CDGS 37; ACT-CL J0025.4-1222; MCXC J0025.4-1222 | |
 | [MACS J0035.4‐2015](MACS-J0035.4‐2015) | 00:35:26.16 | -20:15:44.3 | 0.352 | WHL J003526.2-201544; SPT-CL J0035-2015; ACT-CL J0035.4-2015; MCXC J0035.4-2015 | |
 | [MACS J0138.0-2155](MACS-J0138.0‐2155) | 01:38:00.0 | -21:55:00 | 0.338 | | Hosted two multiply imaged supernovae: ["SN Requiem"](https://ui.adsabs.harvard.edu/abs/2021NatAs...5.1118R/abstract) and ["SN Encore"](https://ui.adsabs.harvard.edu/abs/2024ApJ...967L..37P/abstract) |
