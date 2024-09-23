@@ -23,6 +23,7 @@ Image sourced from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:S
 3. [Bergamini et al. (2023)](#bergamini-et-al-2023)
 4. [Richard et al. (2021)](#richard-et-al-2021)
 5. [Hubble Frontier Fields](#hubble-frontier-fields)
+6. [Mistele & Durakovic (2024)](#mistele--durakovic-2024)
 
 ---
 
@@ -40,6 +41,10 @@ This pre-_JWST_ model by [Richard et al. (2021)](https://ui.adsabs.harvard.edu/a
 
 ## Hubble Frontier Fields
 The cluster was observed as part of the [Hubble Frontier Fields](https://outerspace.stsci.edu/display/HPR/HST+Frontier+Fields) program. Program data products available [here](https://archive.stsci.edu/prepds/frontier/); models available [here](https://archive.stsci.edu/pub/hlsp/frontier/abell2744/models/); acknowledgement information [here](https://archive.stsci.edu/prepds/frontier/lensmodels/).
+
+## Mistele & Durakovic (2024)
+[Mistele & Durakovic (2024)](https://ui.adsabs.harvard.edu/abs/2024arXiv240807026M/abstract) created a model of Abell 1835 and Abell 2744 as part of their tests of their new non-parametric method to infer galaxy cluster masses from weak lensing, which is the main focus of the paper.
+
 
 # Additional information
 
