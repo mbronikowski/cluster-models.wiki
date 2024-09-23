@@ -13,7 +13,7 @@
 ---
 
 # Publications and models
-1. [Richard et al. (2021)](richard-et-al-2021)
+1. [Richard et al. (2021)](#richard-et-al-2021)
 2. [Reionization Lensing Cluster Survey (RELICS)](#Reionization-Lensing-Cluster-Survey-RELICS)
 
 ---
