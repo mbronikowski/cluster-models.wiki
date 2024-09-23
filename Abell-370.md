@@ -18,8 +18,8 @@ Image from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gravitati
 ---
 
 # Publications and models
-1. [Niemiec et al. (2023)](niemiec-et-al-2023)
-2. [Richard et al. (2021)](richard-et-al-2021)
+1. [Niemiec et al. (2023)](#niemiec-et-al-2023)
+2. [Richard et al. (2021)](#richard-et-al-2021)
 3. [Hubble Frontier Fields](#hubble-frontier-fields)
 
 ---
