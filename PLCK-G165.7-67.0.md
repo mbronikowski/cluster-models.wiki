@@ -14,12 +14,15 @@
 
 # Publications and models
 
-1. [Frye et al. (2019)](#frye-et-al-2019)
+1. [Frye et al. (2024) (SN H0pe)](#frye-et-al-2024)
+2. [Frye et al. (2019)](#frye-et-al-2019)
 
 ---
 
-## Frye et al. (2019)
+## Frye et al. (2024)
+The cluster was modeled by [Frye et al. (2024)](https://ui.adsabs.harvard.edu/abs/2024ApJ...961..171F/abstract). The paper also describes the discovery of the multiply-imaged supernova "SN H0pe".
 
+## Frye et al. (2019)
 The cluster was modeled by [Frye et al. (2019)](https://ui.adsabs.harvard.edu/abs/2019ApJ...871...51F/abstract).
 
 
