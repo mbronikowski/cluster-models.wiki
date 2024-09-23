@@ -4,12 +4,12 @@
 | **Quick Information**    |  |
 |-------------------|--|
 | **Cluster Name**  | Abell 1835 |
-| **RA**       | hh:mm:ss.ss |
-| **DEC**       | dd:mm:ss.ss |
-| **Redshift** | 0.00 |
-| **Alternate names**    | Other names found in literature |
-| **Online database links**   | (Link) |
-| **Telescope images**  | Links to databases of images from HST, JWST etc |
+| **RA**       | 14:01:02.28 |
+| **DEC**       | +02:53:48.4 |
+| **Redshift** | 0.252 |
+| **Alternate names**    |  ACT-CL J1401.0+0252; MCXC J1401.0+0252 |
+| **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=Abell+1835), [SIMBAD](http://simbad.u-strasbg.fr/simbad/sim-id?Ident=ABELL+1835) |
+| **Telescope images**  |  |
 
 ---
 
