@@ -13,9 +13,13 @@
 ---
 
 # Publications and models
-1. [Reionization Lensing Cluster Survey (RELICS)](#Reionization-Lensing-Cluster-Survey-RELICS)
+1. [Richard et al. (2021)](richard-et-al-2021)
+2. [Reionization Lensing Cluster Survey (RELICS)](#Reionization-Lensing-Cluster-Survey-RELICS)
 
 ---
+
+## Richard et al. (2021)
+This model by [Richard et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021A%26A...646A..83R/abstract) is based on MUSE observations of the cluster. Model available [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/models/MACS0257/); project page [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/).
 
 ## Reionization Lensing Cluster Survey (RELICS)
 The cluster was observed as part of the Reionization Lensing Cluster Survey (RELICS) program ([Coe et al. 2019](https://ui.adsabs.harvard.edu/abs/2019ApJ...884...85C/abstract)). Program page [here](https://relics.stsci.edu/), MAST webpage [here](https://archive.stsci.edu/hlsp/relics). Lens models available [here](https://archive.stsci.edu/hlsps/relics/macs0257m23/models/). 
