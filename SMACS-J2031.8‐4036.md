@@ -5,7 +5,7 @@
 |-------------------|--|
 | **Cluster Name**  | SMACS J2031.8-4036 |
 | **RA**       | 20:31:47.84 |
-| **DEC**       | 40:36:54.76 |
+| **DEC**       | -40:36:54.76 |
 | **Redshift** |  0.331 |
 | **Alternate names**    |  |
 | **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=SMACS+J2031.8-4036), [SIMBAD](http://simbad.u-strasbg.fr/simbad/sim-id?Ident=SMACS+J2031.8-4036) |
