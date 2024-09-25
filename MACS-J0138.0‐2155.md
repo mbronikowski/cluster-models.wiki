@@ -17,6 +17,7 @@
 
 1. [Rodney et al. (2021)](#rodney-et-al-2021)
 
+2. [Newman et al. (2018)](#newman-et-al-2018)
 
 ---
 
@@ -25,6 +26,11 @@
 ## Rodney et al. (2021)
 
 [Rodney et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021NatAs...5.1118R/abstract) performed lens modelling as part of the analysis of the multiply-imaged supernova "SN Requiem". The authors provide locations for components of the LENSTOOL mass model of MACS J0138 [on the article page, under "Source Data"](https://www.nature.com/articles/s41550-021-01450-9#Sec14).
+
+
+## Newman et al. (2018)
+
+[Newman et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018ApJ...862..126N/abstract) created a series of models using both [custom code](https://ui.adsabs.harvard.edu/abs/2015ApJ...814...26N/abstract), as well as Lenstool, as part of their analysis.
 
 
 # Additional information
