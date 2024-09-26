@@ -1,7 +1,3 @@
-# Cluster name
-
-[Optional: embedded cluster picture. Keep it sufficiently small to limit page size]
-
 ---
 
 
@@ -19,16 +15,20 @@
 
 # Publications and models
 1. [Beauchesne et al. (2024)](#Beauchesne-et-al-2024)
-2. [Richard et al. (2021)](#Richard-et-al-2021)
-3. [Bergamini et al. (2019)](#Bergamini-et-al-2019)
-4. [Bonamago et al. (2018)](#Bonamago-et-al-2018)
-5. [Caminha et al. (2016)](#Caminha-et-al-2016)
-6. [Hubble Frontier Fields](#hubble-frontier-fields)
+2. [Limousin et al. (2022)](#limousin-et-al-2022)
+3. [Richard et al. (2021)](#Richard-et-al-2021)
+4. [Bergamini et al. (2019)](#Bergamini-et-al-2019)
+5. [Bonamago et al. (2018)](#Bonamago-et-al-2018)
+6. [Caminha et al. (2016)](#Caminha-et-al-2016)
+7. [Hubble Frontier Fields](#hubble-frontier-fields)
 
 ---
 
 ## Beauchesne et al. (2024)
 Model by [Beauchesne et al. (2024)](https://ui.adsabs.harvard.edu/abs/2024MNRAS.527.3246B/abstract). Model available for download on Github [here](https://github.com/njzifjoiez/AS1063-model-Beauchesne-2023). The authors also publish a new analysis of the MUSE data cube on [Johan Richard's page](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/).
+
+## Limousin et al. (2022)
+[Limousin et al. (2022)](https://ui.adsabs.harvard.edu/abs/2022A%26A...664A..90L/abstract) developed a parametric model, which revisits the [Bergamini et al. (2019)](#bergamini-et-al-2019) model.
 
 ## Richard et al. (2021)
 This pre-_JWST_ model by [Richard et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021A%26A...646A..83R/abstract) is based on MUSE observations of the cluster. Model available [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/models/AS1063/); project page [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/).
