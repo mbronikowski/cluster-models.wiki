@@ -49,6 +49,7 @@ The project wiki is the primary database of the project. The primary goal of the
 | [SMACS J0723.3-7327](SMACS-J0723.3‐7327) | 07:23:13.30 | -73:27:25.2 | 0.388 | PLCKESZ G284.99-23.70, PLCK G285.0-23.7 | |
 | [SMACS J2031.8-4036](SMACS-J2031.8‐4036) | 20:31:47.84 | -40:36:54.76 | 0.331 | | |
 | [SMACS J2131.1-4019](SMACS-J2131.1‐4019) | 21:31:03.82 | -40:19:17.8 | 0.447 | SPT-CL J2131-4019; ACT-CL J2131.0-4019 | |
+| [SMACS J2332.4-5358](SMACS-J2332.4‐5358) | 23:32:27.48 | -53:58:28.2 | 0.415 | LCS-CL J233227-5358.4; PSZ2 G325.99-59.4 | |
 | [MS1008.1-1224](MS1008.1‐1224) | 10:10:31.76 | -12:40:05.4 | 0.301 | MCXC J1010.5-1239; ClG 1008-12 | |
 | [PLCK G165.7+67.0](PLCK-G165.7-67.0) | 11:27:14.50 | +42:28:25.0 | 0.351 | | Hosted the multiply-imaged supernova ["SN H0pe"](https://ui.adsabs.harvard.edu/abs/2024ApJ...961..171F/abstract). |
 | [PLCK G171.9-40.7](PLCK-G171.9‐40.7) | 03:12:55.37 | +08:22:49.8 | 0.270 | RXGCC 131 | |
