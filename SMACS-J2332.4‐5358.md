@@ -6,7 +6,7 @@
 | **Quick Information**    |  |
 |-------------------|--|
 | **Cluster Name**  | SMACS J2332.4-5358 |
-| **RA**       | 23h32m27.48 |
+| **RA**       | 23:32:27.48 |
 | **DEC**       | -53:58:28.2 |
 | **Redshift** | 0.415 |
 | **Alternate names**    | LCS-CL J233227-5358.4; PSZ2 G325.99-59.4 |
