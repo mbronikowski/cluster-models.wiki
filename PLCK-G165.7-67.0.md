@@ -7,7 +7,7 @@
 | **DEC**       | +42:28:25.0 |
 | **Redshift** | 0.351 |
 | **Alternate names**    | |
-| **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=PLCK+G165.7%252B67.0) |
+| **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=PLCK+G165.7+67.0) |
 | **Telescope images**  |  |
 
 ---
