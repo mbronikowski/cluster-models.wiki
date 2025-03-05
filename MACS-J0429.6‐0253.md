@@ -1,0 +1,29 @@
+---
+
+
+| **Quick Information**    |  |
+|-------------------|--|
+| **Cluster Name**  | MACS J0429.6-0253 |
+| **RA**       | 04:29:35.95 |
+| **DEC**       | -02:53:06.2 |
+| **Redshift** | 0.399 |
+| **Alternate names**    | ACT-CL J0429.6-0253; MCXC J0429.5-0253 |
+| **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=MACS+J0429.6-0253); [SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=MACS+J0429.6-0253) |
+| **Telescope images**  |  |
+
+---
+
+# Publications and models
+1. [CLASH](#CLASH-Zitrin-et-al-2015)
+
+---
+
+## CLASH: Zitrin et al. (2015)
+The cluster was analysed as part of the Cluster Lensing And Supernova survey with Hubble (CLASH) cluster sample. Model download [here](https://archive.stsci.edu/missions/hlsp/clash/macs0429/models/); model description by [Zitrin et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015ApJ...801...44Z/abstract); CLASH website [here](https://www.stsci.edu/~postman/CLASH/for_astronomers.html).
+
+
+# Additional information
+
+
+
+# Comments & Discussion
