@@ -26,7 +26,7 @@ Image sourced from [Wikimedia](https://commons.wikimedia.org/wiki/File:Color_ima
 6. [Bonamigo et al. (2018)](bonamigo-et-al-2018)
 7. [Caminha et al. (2017)](caminha-et-al-2017)
 8. [Hubble Frontier Fields](hubble-frontier-fields)
-
+9. [CLASH](#CLASH-Zitrin-et-al-2015)
 ---
 
 ## Bergamini et al. (2023)
@@ -54,6 +54,9 @@ Lens model by [Caminha et al. (2017)](https://ui.adsabs.harvard.edu/abs/2017A%26
 
 ## Hubble Frontier Fields
 The cluster was observed as part of the Hubble Frontier Fields (HFF) program. Program website [here](https://outerspace.stsci.edu/display/HPR/HST+Frontier+Fields), MAST webpage [here](https://archive.stsci.edu/prepds/frontier/). Models available [here](https://archive.stsci.edu/pub/hlsp/frontier/macs0416/models/), acknowledgement information [here](https://archive.stsci.edu/prepds/frontier/lensmodels/).
+
+## CLASH: Zitrin et al. (2015)
+The cluster was analysed as part of the Cluster Lensing And Supernova survey with Hubble (CLASH) cluster sample. Model download [here](https://archive.stsci.edu/missions/hlsp/clash/macs0416/models/); model description by [Zitrin et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015ApJ...801...44Z/abstract); CLASH website [here](https://www.stsci.edu/~postman/CLASH/for_astronomers.html).
 
 
 # Additional information
