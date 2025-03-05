@@ -10,6 +10,7 @@ The project wiki is the primary database of the project. The primary goal of the
 | [1RXS J060313.4+421231](1RXS-J060313.4-421231) | 06:03:13.40 | +42:12:31.0 | 0.225 | | |
 | [Abell 370](Abell-370) | 02:39:53.12 | -01:34:56.0 | 0.375 | NSCS J023955-013321; ZwCl 0237.2-0146; WHL J023953.1-013456; ACT-CL J0239-0134 | Hosted an archival [multiply-imaged supernova](https://ui.adsabs.harvard.edu/abs/2022Natur.611..256C/abstract) |
 | [Abell 697](Abell-697) | 08:42:56.69 | +36:21:45.0 | 0.281 | ZwCl 0839.5+3631; MCXC J0842.9+3621; RBS 0719; PSZ1 G186.37+37.26 | |
+| [Abell 1423](Abell-1423) | 11:57:22.50 | +33:39:18.00 | 0.213 | ZwCl 1154.9+3400; SCL 110 NED01; RBS 1052; PLCKESZ G180.62+76.65; ACO 1423 | |
 | [Abell 1489](Abell-1489) | 12:12:32.04 | +27:29:19.1 | 0.280 | NSCS J121229+273051; RM J121218.5+273255.1 | |
 | [Abell 1689](Abell-1689) | 13:11:29.51 | -01:20:28.0 | 0.187 | NSC J131127-012045; ZwCl 1308.8-0103; WHL J131129.5-012028 | |
 | [Abell 1722](Abell-1722) | 13:20:08.40 | +70:04:37.0 | 0.328 |  **MACS J1319.9+7003**; ZwCl 1317.3+7018 | |
