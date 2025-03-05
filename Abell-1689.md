@@ -22,7 +22,11 @@ Image sourced from [Wikimedia](https://commons.wikimedia.org/wiki/File:New_Hubbl
 
 
 ---
+## Limousin et al. (2007)
+The cluster was studied by [Limousin et al. (2007)](https://ui.adsabs.harvard.edu/abs/2007ApJ...668..643L/abstract). Model download available on the [Lenstool website](https://projets.lam.fr/projects/lenstool/wiki).
 
+## LoCuSS
+The cluster was studied by the Local Cluster Substructure Survey. Model description by [Richard et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010MNRAS.404..325R/abstract). [Program website](https://www.sr.bham.ac.uk/locuss/home.php). 
 
 
 # Additional information
