@@ -16,7 +16,7 @@
 # Publications and models
 1. [CLASH](#CLASH-Zitrin-et-al-2015)
 2. [Newman et al. (2011)](Newman-et-al-2011)
-
+3. [LoCuSS](LoCuSS)
 ---
 
 ## CLASH: Zitrin et al. (2015)
@@ -24,6 +24,9 @@ The cluster was analysed as part of the Cluster Lensing And Supernova survey wit
  
 ## Newman et al. (2011)
 The cluster was modeled gravitationally by [Newman et al. (2011)(https://ui.adsabs.harvard.edu/abs/2011ApJ...728L..39N/abstract).
+
+## LoCuSS
+The cluster was studied by the Local Cluster Substructure Survey. Model description by [Richard et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010MNRAS.404..325R/abstract). [Program website](https://www.sr.bham.ac.uk/locuss/home.php). 
 
 
 # Additional information
