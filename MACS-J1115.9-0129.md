@@ -1,0 +1,32 @@
+
+
+---
+
+
+| **Quick Information**    |  |
+|-------------------|--|
+| **Cluster Name**  | MACS J1115.9+0129 |
+| **RA**       | 11:15:51.90 |
+| **DEC**       | +01:29:55.07 |
+| **Redshift** | 0.352 |
+| **Alternate names**    | RX J1115.8+0129 |
+| **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=MACS+J1115.9%252B0129); [SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=MACS+J1115.9%252B0129) |
+| **Telescope images**  | |
+
+---
+
+# Publications and models
+1. [CLASH](#CLASH-Zitrin-et-al-2015)
+
+---
+
+## CLASH: Zitrin et al. (2015)
+The cluster was analysed as part of the Cluster Lensing And Supernova survey with Hubble (CLASH) cluster sample. Model download [here](https://archive.stsci.edu/missions/hlsp/clash/macs1115/models/); model description by [Zitrin et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015ApJ...801...44Z/abstract); CLASH website [here](https://www.stsci.edu/~postman/CLASH/for_astronomers.html).
+
+
+# Additional information
+
+
+
+# Comments & Discussion
+
