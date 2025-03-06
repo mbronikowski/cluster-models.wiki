@@ -1,0 +1,32 @@
+[Optional: embedded cluster picture. Keep it sufficiently small to limit page size]
+
+---
+
+
+| **Quick Information**    |  |
+|-------------------|--|
+| **Cluster Name**  | MACS J1311.0-0311 |
+| **RA**       | 13:11:01.80 |
+| **DEC**       | -03:10:39.8 |
+| **Redshift** | 0.494 |
+| **Alternate names**    | CDGS 31; WHL J131101.8-031040; ACT-CL J1311.0-0310; MCXC J1311.0-0310 |
+| **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=+CDGS+31); [SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=MACS+J1311.0-0311) |
+| **Telescope images**  |  |
+
+---
+
+# Publications and models
+1. [CLASH](#CLASH-Zitrin-et-al-2015)
+
+---
+
+## CLASH: Zitrin et al. (2015)
+The cluster was analysed as part of the Cluster Lensing And Supernova survey with Hubble (CLASH) cluster sample. Model download [here](https://archive.stsci.edu/missions/hlsp/clash/macs1311/models/); model description by [Zitrin et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015ApJ...801...44Z/abstract); CLASH website [here](https://www.stsci.edu/~postman/CLASH/for_astronomers.html).
+
+
+# Additional information
+
+
+
+# Comments & Discussion
+
