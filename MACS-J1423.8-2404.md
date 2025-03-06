@@ -8,7 +8,7 @@
 | **DEC**       | +24:04:40.1 |
 | **Redshift** | 0.545 |
 | **Alternate names**    | WHL J142347.9+240442; GMBCG J215.94948+24.07846; MCXC J1423.7+2404 |
-| **Online database links**   | [NED}(https://ned.ipac.caltech.edu/byname?objname=MACS+J1423.8%252B2404); [SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=MACS+J1423.8%252B2404) |
+| **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=MACS+J1423.8%252B2404); [SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=MACS+J1423.8%252B2404) |
 | **Telescope images**  |  |
 
 ---
