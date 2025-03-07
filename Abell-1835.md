@@ -26,7 +26,7 @@
 The cluster was modeled by [Morandi et al. (2012)](https://ui.adsabs.harvard.edu/abs/2012MNRAS.425.2069M/abstract).
 
 ## LoCuSS
-The cluster was studied by the Local Cluster Substructure Survey. [Model description](https://ui.adsabs.harvard.edu/abs/2010MNRAS.404..325R/abstract). [Program website](https://www.sr.bham.ac.uk/locuss/home.php). Model download available on the [Lenstool](https://projets.lam.fr/projects/lenstool/wiki) webpage.
+The cluster was studied by the Local Cluster Substructure Survey (LoCuSS). [Model description](https://ui.adsabs.harvard.edu/abs/2010MNRAS.404..325R/abstract). [Program website](https://www.sr.bham.ac.uk/locuss/home.php). Model download available on the [Lenstool](https://projets.lam.fr/projects/lenstool/wiki) webpage.
 
 # Additional information
 
