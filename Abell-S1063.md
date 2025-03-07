@@ -21,6 +21,7 @@
 5. [Bonamago et al. (2018)](#Bonamago-et-al-2018)
 6. [Caminha et al. (2016)](#Caminha-et-al-2016)
 7. [Hubble Frontier Fields](#hubble-frontier-fields)
+8. [CLASH](#CLASH-Zitrin-et-al-2015)
 
 ---
 
@@ -44,6 +45,9 @@ Model by [Caminha et al. (2016)](https://ui.adsabs.harvard.edu/abs/2016A%26A...5
 
 ## Hubble Frontier Fields
 The cluster was observed as part of the [Hubble Frontier Fields](https://outerspace.stsci.edu/display/HPR/HST+Frontier+Fields) program. Program data products available [here](https://archive.stsci.edu/prepds/frontier/); models available [here](https://archive.stsci.edu/pub/hlsp/frontier/abells1063/models/); acknowledgement information [here](https://archive.stsci.edu/prepds/frontier/lensmodels/).
+
+## CLASH: Zitrin et al. (2015)
+The cluster was analysed as part of the Cluster Lensing And Supernova survey with Hubble (CLASH) cluster sample. Model download [here](https://archive.stsci.edu/missions/hlsp/clash/rxj2248/models/); model description by [Zitrin et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015ApJ...801...44Z/abstract); CLASH website [here](https://www.stsci.edu/~postman/CLASH/for_astronomers.html).
 
 # Additional information
 
