@@ -18,16 +18,20 @@ Image sourced from [Wikimedia](https://commons.wikimedia.org/wiki/File:Color_ima
 ---
 
 # Publications and models
-1. [Bergamini et al. (2023)](#bergamini-et-al-2023)
-2. [Limousin et al. (2022)](#limousin-et-al-2022)
-3. [Bergamini et al. (2021)](#bergamini-et-al-2021)
-4. [Richard et al. (2021)](#richard-et-al-2021)
-5. [Bergamini et al. (2019)](#bergamini-et-al-2019)
-6. [Bonamigo et al. (2018)](bonamigo-et-al-2018)
-7. [Caminha et al. (2017)](caminha-et-al-2017)
-8. [Hubble Frontier Fields](hubble-frontier-fields)
-9. [CLASH](#CLASH-Zitrin-et-al-2015)
+1. [Perera et al. (2025)](#Perera-et-al-2025)
+2. [Bergamini et al. (2023)](#bergamini-et-al-2023)
+3. [Limousin et al. (2022)](#limousin-et-al-2022)
+4. [Bergamini et al. (2021)](#bergamini-et-al-2021)
+5. [Richard et al. (2021)](#richard-et-al-2021)
+6. [Bergamini et al. (2019)](#bergamini-et-al-2019)
+7. [Bonamigo et al. (2018)](bonamigo-et-al-2018)
+8. [Caminha et al. (2017)](caminha-et-al-2017)
+9. [Hubble Frontier Fields](hubble-frontier-fields)
+10. [CLASH](#CLASH-Zitrin-et-al-2015)
 ---
+
+## Perera et al. (2025)
+The cluster was studied by [Perera et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025MNRAS.536.2690P/abstract). Data generated from this article will be shared upon reasonable request to the corresponding author.
 
 ## Bergamini et al. (2023)
 Lens model by [Bergamini et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023A%26A...674A..79B/abstract), model available for download [here](https://www.fe.infn.it/astro/lensing/M0416_Bergamini22/). Incorporates MUSE/VLT data.
