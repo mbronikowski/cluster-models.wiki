@@ -21,6 +21,7 @@ Image from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gravitati
 1. [Niemiec et al. (2023)](#niemiec-et-al-2023)
 2. [Richard et al. (2021)](#richard-et-al-2021)
 3. [Hubble Frontier Fields](#hubble-frontier-fields)
+4. [Richard et al. (2010)](#Richard-et-al-2010)
 
 ---
 ## Niemiec et al. (2023)
@@ -32,6 +33,8 @@ This pre-_JWST_ model by [Richard et al. (2021)](https://ui.adsabs.harvard.edu/a
 ## Hubble Frontier Fields
 The cluster was observed as part of the [Hubble Frontier Fields](https://outerspace.stsci.edu/display/HPR/HST+Frontier+Fields) program. Program data products available [here](https://archive.stsci.edu/prepds/frontier/); models available [here](https://archive.stsci.edu/pub/hlsp/frontier/abell370/models/); acknowledgement information [here](https://archive.stsci.edu/prepds/frontier/lensmodels/).
 
+## Richard et al. (2010)
+The cluster was studied by [Richard et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010MNRAS.402L..44R/abstract). The lens model is available for download on the [Lenstool website](https://projets.lam.fr/projects/lenstool/wiki). 
 
 
 # Additional information
