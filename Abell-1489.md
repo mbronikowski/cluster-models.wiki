@@ -20,7 +20,7 @@
 ---
 
 ## Zitrin et al. (2020)
-The cluster was modeled by [Zitrin et al. (2020)](https://ui.adsabs.harvard.edu/abs/2020ApJ...903..137Z/abstract) based on _HST_ and Gemini North data. Data download link in article [here](https://www.stsci.edu/~koekemoer/zitrin/RMJ1212) (link appears defunct as of Sep 2024).
+The cluster was modeled by [Zitrin et al. (2020)](https://ui.adsabs.harvard.edu/abs/2020ApJ...903..137Z/abstract) based on _HST_ and Gemini North data. Data download link in article [here](https://www.stsci.edu/~koekemoer/zitrin/RMJ1212).
 
 # Additional information
 
