@@ -91,8 +91,10 @@ The project wiki is the primary database of the project. The primary goal of the
 | [RXC J0600.1-2007](RXC-J0600.1‐2007) | 06:00:16.97 | -20:06:16.1 | 0.460 | **MACS J0600.1-2008**; PSZ1 G225.91-19.98; SPT-CL J0600-2007 | |
 | [RX J0152.7-1357](RX-J0152.7‐1357) | 01:52:41.00 | -13:57:45.0 | 0.836 | WARP J0152.7-1357; ACT-CL J0152.7-1357; CL J0152.7-1357 | |
 | [RX J2129.7+0005](RX-J2129.7-0005) | 21:29:39.97 | +00:05:21.83 | 0.234 | WISEA J212939.97+000521.8; WISE J212939.98+000521.9; 2MASX J21293995+0005207; 2MASS J21293997+0005213; SDSS J212939.95+000521.1 | |
+| [SDSS J1004+4112](SDSS-J1004-4112) | 10:04:33.83 | +41:12:34.73 | 0.68 | | The cluster has a background multiply-imaged quasar. |
 | [SDSS J1029+2623](SDSS-J1029-2623) | 10:29:11.90 | +26:23:38.00 | 0.588 | CXOGSG J102911.9+262338; 1RXS J102912.0+262338 | The cluster has a background multiply-imaged quasar. |
 | [SDSS J1226+2152](SDSS-J1226-2152) | 12:26:51.74 | +21:52:25.57 | 0.430 | | |
+| [SDSS J1326+4806](SDSS-J1326-4806) | 13:26:00.01 | +48:06:43.53 | 0.396 | | The cluster has a background multiply-imaged quasar. |
 | [SDSS J1723+3411](SDSS-J1723-3411) | 17:23:36.50 | +34:11:55.90 | 1.329 | | | 
 | [SDSS J2222+2745](SDSS-J2222-2745) | 22:22:08.58 | +27:45:35.63 | 0.489 | WHL J222208.6+274536 | The cluster has a background multiply-imaged quasar. |
 | [SPT-CL J0356-5337](SPT‐CL-J0356‐5337) | 03:56:20.52 |  -53:37:59.2 | 1.035 | ACT-CL J0356.3-5337, PSZSPT J0356-5337 | |
