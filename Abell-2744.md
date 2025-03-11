@@ -22,8 +22,9 @@ Image sourced from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:S
 2. [JWST UNCOVER Program](#JWST-UNCOVER-Program)
 3. [Bergamini et al. (2023)](#bergamini-et-al-2023)
 4. [Richard et al. (2021)](#richard-et-al-2021)
-5. [Hubble Frontier Fields](#hubble-frontier-fields)
-6. [Mistele & Durakovic (2024)](#mistele--durakovic-2024)
+5. [Sebesta et al. (2019)](#Sebesta-et-al-2019)
+6. [Hubble Frontier Fields](#hubble-frontier-fields)
+7. [Mistele & Durakovic (2024)](#mistele--durakovic-2024)
 
 ---
 
@@ -38,6 +39,9 @@ This pre-_JWST_ model is now considered obsolete (see P. Bergamini's page [here]
 
 ## Richard et al. (2021)
 This pre-_JWST_ model by [Richard et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021A%26A...646A..83R/abstract) is based on MUSE observations of the cluster. Model available [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/models/A2744/); project page [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/).
+
+## Sebesta et al. (2019)
+[Sebesta et al. (2019)](https://ui.adsabs.harvard.edu/abs/2019MNRAS.488.3251S/abstract) constructed a free-form lens model using GRALE. 
 
 ## Hubble Frontier Fields
 The cluster was observed as part of the [Hubble Frontier Fields](https://outerspace.stsci.edu/display/HPR/HST+Frontier+Fields) program. Program data products available [here](https://archive.stsci.edu/prepds/frontier/); models available [here](https://archive.stsci.edu/pub/hlsp/frontier/abell2744/models/); acknowledgement information [here](https://archive.stsci.edu/prepds/frontier/lensmodels/).
