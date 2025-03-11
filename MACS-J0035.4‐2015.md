@@ -24,6 +24,7 @@ The cluster was observed as part of the Reionization Lensing Cluster Survey (REL
 
 # Additional information
 
+[Furtak et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023MNRAS.522.5142F/abstract) report a discovery of a triply-imaged AGN lensed by this cluster.
 
 # Comments & Discussion
 
