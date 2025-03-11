@@ -15,11 +15,16 @@
 
 # Publications and models
 1. [Massey et al. (2018)](#Massey-et-al-2018)
+2. [Massey et al. (2015)](#Massey-et-al-2015)
 
 ---
 
 ## Massey et al. (2018)
 [Massey et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.477..669M/abstract) constructed two lens models for Abell 3827, using Atacama Large Millimetre Array (ALMA) and Very Large Telescope/Multi-Unit Spectroscopic Explorer data.
+
+
+## Massey et al. (2015)
+[Massey et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015MNRAS.449.3393M/abstract) constructed two lens models for Abell 3827.
 
 
 # Additional information
