@@ -39,6 +39,7 @@ The project wiki is the primary database of the project. The primary goal of the
 | [ACT-CL J0102-4915](ACT‐CL-J0102‐4915) | 01:02:52.50 | -49:14:58.0 | 0.870 | **El Gordo**, SPT-CL J0102-4915 | |
 | [CL0024+1654](CL0024-1654) | 00:26:35.70 | +17:09:46.0 | 0.394 | WHL J002635.7+170943 | |
 | [CL J1226.9+3332](CL-J1226.9-3332) | 12:26:58.00 | +33:32:54.1 | 0.891 | WARP J1226.9+3332; 400d J1226+3332; BMW-HRI J122657.3+333253; MCXC J1226.9+3332 | |
+| [COOL J0335-1927](COOL-J0335‐1927) | 03:35:04.0 | -19:27:51.0 | 0.418 | | The cluster has a background multiply-imaged quasar. |
 | [COOL J0542-2125](COOL-J0542‐2125) | 05:42:57.23 | -21:25:34.14 | 0.61 | | The cluster has a background multiply-imaged quasar. |
 | [MACS J0025.4-1222](MACS-J0025.4‐1222) | 00:25:29.38 | -12:22:37.1 | 0.584 | CDGS 37; ACT-CL J0025.4-1222; MCXC J0025.4-1222 | |
 | [MACS J0035.4‐2015](MACS-J0035.4‐2015) | 00:35:26.16 | -20:15:44.3 | 0.352 | WHL J003526.2-201544; SPT-CL J0035-2015; ACT-CL J0035.4-2015; MCXC J0035.4-2015 | The cluster has a background multiply-imaged quasar. |
