@@ -20,10 +20,14 @@ Image sourced from [Wikimedia](https://commons.wikimedia.org/wiki/File:New_Hubbl
 
 # Publications and models
 
-1. [LoCuSS](LoCuSS)
-2. [Limousin et al. (2007)](Limousin-et-al-2007)
+1. [Ghosh et al. (2023)](#Ghosh-et-al-2023)
+2. [LoCuSS](LoCuSS)
+3. [Limousin et al. (2007)](Limousin-et-al-2007)
 
 ---
+
+## Ghosh et al. (2023)
+[Ghosh et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023MNRAS.525.2519G/abstract) constructed a free-form lens model using GRALE. The data products associated with this article will be shared on reasonable request to the corresponding authors.
 
 ## LoCuSS
 The cluster was studied by the Local Cluster Substructure Survey. Model description by [Richard et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010MNRAS.404..325R/abstract). [Program website](https://www.sr.bham.ac.uk/locuss/home.php). 
