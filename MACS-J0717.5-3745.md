@@ -13,10 +13,14 @@
 
 ---
 # Publications and models
-1. [Hubble Frontier Fields](#hubble-frontier-fields)
-2. [CLASH](#CLASH-Zitrin-et-al-2015)
+1. [Williams, Sebesta & Liesenborgs (2018)](#Williams-Sebesta-Liesenborgs-2018)
+2. [Hubble Frontier Fields](#hubble-frontier-fields)
+3. [CLASH](#CLASH-Zitrin-et-al-2015)
 
 ---
+
+## Williams, Sebesta & Liesenborgs (2018)
+[Williams, Sebesta & Liesenborgs (2018)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.480.3140W/abstract) modeled the gravitational lensing properties of the cluster and compared their findings to the [Kawamata et al. (2016)](https://ui.adsabs.harvard.edu/abs/2016ApJ...819..114K/abstract) model available on the [Hubble Frontier Fields](#Hubble-frontier-fields) website.
 
 ## Hubble Frontier Fields
 The cluster was observed as part of the [Hubble Frontier Fields](https://outerspace.stsci.edu/display/HPR/HST+Frontier+Fields) program. Program data products available [here](https://archive.stsci.edu/prepds/frontier/); models available [here](https://archive.stsci.edu/pub/hlsp/frontier/macs0717/models/); acknowledgement information [here](https://archive.stsci.edu/prepds/frontier/lensmodels/).
