@@ -14,9 +14,13 @@
 ---
 
 # Publications and models
-1. [LoCuSS](LoCuSS)
+1. [Mohammed et al. (2014)](#Mohammed-et-al-2014)
+2. [LoCuSS](LoCuSS)
 
 ---
+
+## Mohammed et al. (2014)
+[Mohammed et al. (2014)](https://ui.adsabs.harvard.edu/abs/2014MNRAS.439.2651M/abstract) constructed lens models of [Abell 1689](Abell-1689), Abell 2218 and [Abell 3827](Abell-3827).
 
 ## LoCuSS
 The cluster was studied by the Local Cluster Substructure Survey (LoCuSS). [Model description](https://ui.adsabs.harvard.edu/abs/2010MNRAS.404..325R/abstract). [Program website](https://www.sr.bham.ac.uk/locuss/home.php). Model download available on the [Lenstool](https://projets.lam.fr/projects/lenstool/wiki) webpage.
