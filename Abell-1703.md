@@ -14,11 +14,16 @@
 ---
 
 # Publications and models
-1. [Richard et al. (2009)](Richard-et-al-2009)
-2. [Limousin et al. (2008)](#Limousin-et-al-2008)
+1. [Zitrin et al. (2010)](#Zitrin-et-al-2010)
+2. [Richard et al. (2009)](Richard-et-al-2009)
+3. [Limousin et al. (2008)](#Limousin-et-al-2008)
 
 
 ---
+
+## Zitrin et al. (2010)
+[Zitrin et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010MNRAS.408.1916Z/abstract) conducted a comparison of independent lens-modeling techniques on this cluster, and created their own lens models.
+
 ## Richard et al. (2009)
 The cluster was studied gravitationally by [Richard et al. (2009)](https://ui.adsabs.harvard.edu/abs/2009A%26A...498...37R/abstract) using Keck spectroscopy.
 
