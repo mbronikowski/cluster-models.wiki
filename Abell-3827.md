@@ -29,7 +29,7 @@
 
 
 ## Mohammed et al. (2014)
-[Mohammed et al. (2014)](https://ui.adsabs.harvard.edu/abs/2014MNRAS.439.2651M/abstract) constructed lens models of [Abell 1689](Abell-1689), [Abell 2218](Abell-2218) and [Abell 3827](Abell-3827).
+[Mohammed et al. (2014)](https://ui.adsabs.harvard.edu/abs/2014MNRAS.439.2651M/abstract) constructed lens models of [Abell 1689](Abell-1689), [Abell 2218](Abell-2218) and Abell 3827.
 
 # Additional information
 
