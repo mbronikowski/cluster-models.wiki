@@ -41,7 +41,7 @@ The project wiki is the primary database of the project. The primary goal of the
 | [CL J1226.9+3332](CL-J1226.9-3332) | 12:26:58.00 | +33:32:54.1 | 0.891 | WARP J1226.9+3332; 400d J1226+3332; BMW-HRI J122657.3+333253; MCXC J1226.9+3332 | |
 | [COOL J0542-2125](COOL-J0542‐2125) | 05:42:57.23 | -21:25:34.14 | 0.61 | | The cluster has a background multiply-imaged quasar. |
 | [MACS J0025.4-1222](MACS-J0025.4‐1222) | 00:25:29.38 | -12:22:37.1 | 0.584 | CDGS 37; ACT-CL J0025.4-1222; MCXC J0025.4-1222 | |
-| [MACS J0035.4‐2015](MACS-J0035.4‐2015) | 00:35:26.16 | -20:15:44.3 | 0.352 | WHL J003526.2-201544; SPT-CL J0035-2015; ACT-CL J0035.4-2015; MCXC J0035.4-2015 | |
+| [MACS J0035.4‐2015](MACS-J0035.4‐2015) | 00:35:26.16 | -20:15:44.3 | 0.352 | WHL J003526.2-201544; SPT-CL J0035-2015; ACT-CL J0035.4-2015; MCXC J0035.4-2015 | The cluster has a background multiply-imaged quasar. |
 | [MACS J0138.0-2155](MACS-J0138.0‐2155) | 01:38:00.0 | -21:55:00 | 0.338 | | Hosted two multiply imaged supernovae: ["SN Requiem"](https://ui.adsabs.harvard.edu/abs/2021NatAs...5.1118R/abstract) and ["SN Encore"](https://ui.adsabs.harvard.edu/abs/2024ApJ...967L..37P/abstract) |
 | [MACS J0159.8‐0849](MACS-J0159.8‐0849) | 01:59:49.33 | -08:49:58.9 | 0.405 | CDGS 21; WHL J015949.3-084959; MCXC J0159.8-0850; PSZRX G167.59-65.58 | |
 | [MACS J0257.1-2325](MACS-J0257.1‐2325) | 02:57:09.15 | -23:26:05.8 | 0.505 | MCXC J0257.1-2326; 1RXS J025709.6-232549; ACT-CL J0257.1-2325 | |
@@ -91,6 +91,7 @@ The project wiki is the primary database of the project. The primary goal of the
 | [RXC J0600.1-2007](RXC-J0600.1‐2007) | 06:00:16.97 | -20:06:16.1 | 0.460 | **MACS J0600.1-2008**; PSZ1 G225.91-19.98; SPT-CL J0600-2007 | |
 | [RX J0152.7-1357](RX-J0152.7‐1357) | 01:52:41.00 | -13:57:45.0 | 0.836 | WARP J0152.7-1357; ACT-CL J0152.7-1357; CL J0152.7-1357 | |
 | [RX J2129.7+0005](RX-J2129.7-0005) | 21:29:39.97 | +00:05:21.83 | 0.234 | WISEA J212939.97+000521.8; WISE J212939.98+000521.9; 2MASX J21293995+0005207; 2MASS J21293997+0005213; SDSS J212939.95+000521.1 | |
+| [SDSS J0909+4449](SDSS-J0909-4449) | 09:09:45.81 | +44:50:00.67 | 0.9 | | The cluster has a background multiply-imaged quasar. |
 | [SDSS J1004+4112](SDSS-J1004-4112) | 10:04:33.83 | +41:12:34.73 | 0.68 | | The cluster has a background multiply-imaged quasar. |
 | [SDSS J1029+2623](SDSS-J1029-2623) | 10:29:11.90 | +26:23:38.00 | 0.588 | CXOGSG J102911.9+262338; 1RXS J102912.0+262338 | The cluster has a background multiply-imaged quasar. |
 | [SDSS J1226+2152](SDSS-J1226-2152) | 12:26:51.74 | +21:52:25.57 | 0.430 | | |
