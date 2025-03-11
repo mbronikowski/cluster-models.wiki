@@ -38,7 +38,7 @@ The project wiki is the primary database of the project. The primary goal of the
 | [Abell S295](Abell-S295) | 02:45:29.09 | -53:01:25.3 | 0.300 | SPT-CL J0245-5302; ACT-CL J0245.5-5302 | |
 | [Abell S1063](Abell-S1063) | 22:48:45.76 | -44:31:36.8 | 0.370 | **RXC J2248.7−4431**; SPT-CL J2248-4431; MCXC J2248.7-4431; RBS 1898; PSZ1 G349.46-59.92 | |
 | [ACT-CL J0102-4915](ACT‐CL-J0102‐4915) | 01:02:52.50 | -49:14:58.0 | 0.870 | **El Gordo**, SPT-CL J0102-4915 | |
-| [CL0024+1654](CL0024-1654) | 00:26:35.70 | +17:09:46.0 | 0.394 | WHL J002635.7+170943 | |
+| [Cl 0024+1654](Cl-0024-1654) | 00:26:35.70 | +17:09:46.0 | 0.394 | WHL J002635.7+170943 | |
 | [CL J1226.9+3332](CL-J1226.9-3332) | 12:26:58.00 | +33:32:54.1 | 0.891 | WARP J1226.9+3332; 400d J1226+3332; BMW-HRI J122657.3+333253; MCXC J1226.9+3332 | |
 | [COOL J0335-1927](COOL-J0335‐1927) | 03:35:04.0 | -19:27:51.0 | 0.418 | | The cluster has a background multiply-imaged quasar. |
 | [COOL J0542-2125](COOL-J0542‐2125) | 05:42:57.23 | -21:25:34.14 | 0.61 | | The cluster has a background multiply-imaged quasar. |
