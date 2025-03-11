@@ -29,7 +29,7 @@ Image sourced from [Wikimedia](https://commons.wikimedia.org/wiki/File:Webb%27s_
 Model by [Caminha et al. (2022)](https://ui.adsabs.harvard.edu/abs/2022A%26A...666L...9C/abstract), which incorporates _HST_, _JWST_ and MUSE/VLT data. Model available for download [here](https://cdsarc.cds.unistra.fr/ftp/J/A+A/666/L9/) (CDS page [here](http://cdsarc.u-strasbg.fr/viz-bin/cat/J/A+A/666/L9)). 
 
 ## Reionization Lensing Cluster Survey (RELICS)
-The cluster was observed as part of the Reionization Lensing Cluster Survey (RELICS) program ([Coe et al. 2019](https://ui.adsabs.harvard.edu/abs/2019ApJ...884...85C/abstract)). Program page [here](https://relics.stsci.edu/), MAST webpage [here](https://archive.stsci.edu/hlsp/relics). Lens models available [here](https://archive.stsci.edu/hlsps/relics/smacs0723m73/models/).
+The cluster was observed as part of the Reionization Lensing Cluster Survey (RELICS) program ([Coe et al. 2019](https://ui.adsabs.harvard.edu/abs/2019ApJ...884...85C/abstract)). Program page [here](https://relics.stsci.edu/), MAST webpage [here](https://archive.stsci.edu/hlsp/relics). Lens models available [here](https://archive.stsci.edu/hlsps/relics/smacs0723m73/models/). A recent model description was published by [Sharon et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023ApJS..264...15S/abstract).
 
 
 # Additional information
