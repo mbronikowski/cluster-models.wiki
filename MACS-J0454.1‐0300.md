@@ -14,7 +14,7 @@
 ---
 
 # Publications and models
-1. [Jauzac et al. (2021)(#Jauzac-et-al-2021)
+1. [Jauzac et al. (2021)](#Jauzac-et-al-2021)
 2. [Borys et al. (2004)](#Borys-et-al-2004)
 
 ---
