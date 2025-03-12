@@ -18,7 +18,7 @@
 ---
 
 ## Sharon et al. (2015)
-[Sharon et al. (2015)(https://ui.adsabs.harvard.edu/abs/2015ApJ...814...21S/abstract) created a gravitational lensing model of the galaxy cluster.
+[Sharon et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015ApJ...814...21S/abstract) created a gravitational lensing model of the galaxy cluster.
 
 # Additional information
 
