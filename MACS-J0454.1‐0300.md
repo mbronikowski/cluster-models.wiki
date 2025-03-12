@@ -14,9 +14,13 @@
 ---
 
 # Publications and models
-1. [Borys et al. (2004)](#Borys-et-al-2004)
+1. [Jauzac et al. (2021)(#Jauzac-et-al-2021)
+2. [Borys et al. (2004)](#Borys-et-al-2004)
 
 ---
+
+## Jauzac et al. (2021)
+[Jauzac et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.508.1206J/abstract) created a strong lensing model of this cluster using HST photometry and VLT/MUSE spectroscopy. The data underlying this article will be shared on reasonable request to the corresponding author.
 
 ## Borys et al. (2004)
 The cluster was studied by [Borys et al. (2004)](https://ui.adsabs.harvard.edu/abs/2004MNRAS.352..759B/abstract). The model is available for download on the [Lenstool website](https://projets.lam.fr/projects/lenstool/wiki).
