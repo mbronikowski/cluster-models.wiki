@@ -15,7 +15,7 @@
 
 # Publications and models
 1. [Reionization Lensing Cluster Survey (RELICS)](#Reionization-Lensing-Cluster-Survey-RELICS)
-2. [Ebeling, Qi & Richard (2017)](#Ebeling-Qi-Richard-2017)
+2. [Ebeling, Qi & Richard (2017)](#Ebeling-Qi-Richard-&-2017)
 
 ---
 
