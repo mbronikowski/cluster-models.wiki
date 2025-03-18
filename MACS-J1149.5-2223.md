@@ -32,7 +32,7 @@ Image sourced from: [esahubble.org](https://esahubble.org/images/heic1505b/), cr
 Model by [Schuldt et al. (2024)](https://ui.adsabs.harvard.edu/abs/2024A%26A...689A..42S/abstract) using VLT/MUSE observations. Model available [here](https://www.fe.infn.it/astro/lensing/M1149_Schuldt2024/). See also model list on [this page](https://www.fe.infn.it/astro/lensing/).
 
 ## Zitrin (2021)
-[Zitrin (2021)](#https://ui.adsabs.harvard.edu/abs/2021ApJ...919...54Z/abstract) constructed two grid-based lens models of the cluster. The dPIEeNFW model is available for download [here](https://www.dropbox.com/sh/xkzysm4nhyq28e3/AABJVCWVzbkGdnvyD67CODyha?dl=0).
+[Zitrin (2021)](https://ui.adsabs.harvard.edu/abs/2021ApJ...919...54Z/abstract) constructed two grid-based lens models of the cluster. The dPIEeNFW model is available for download [here](https://www.dropbox.com/sh/xkzysm4nhyq28e3/AABJVCWVzbkGdnvyD67CODyha?dl=0).
 
 ## Grillo et al. (2016)
 Model by [Grillo et al. (2016)](https://ui.adsabs.harvard.edu/abs/2016ApJ...822...78G/abstract) using VLT/MUSE observations. Model available [here](https://www.fe.infn.it/astro/lensing/M1149_Grillo2016/). See also model list on [this page](https://www.fe.infn.it/astro/lensing/).
