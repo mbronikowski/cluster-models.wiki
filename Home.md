@@ -91,7 +91,7 @@ The project wiki is the primary database of the project. The primary goal of the
 | [PLCK G171.9-40.7](PLCK-G171.9‐40.7) | 03:12:55.37 | +08:22:49.8 | 0.270 | RXGCC 131 | |
 | [PLCK G287.0+32.9](PLCK-G287.0-32.9) | 11:50:51.02 | -28:04:09.4 | 0.390 | PSZ2 G286.98+32.90 | |
 | [PSZ1 G209.80+10.23](PSZ1-G209.80-10.23) | 07:22:25.80 | +07:23:44.1 | 0.678 | PLCK G209.79+10.23; PSZ1 0690 | |
-| [PSZ1 G311.65-18.48](PSZ1-G311.65‐18.48) | 15:50:13.27 | -78:12:02.052 | 0.443 | PSZ1 1092 | The galaxy cluster lenses the [Sunburst Arc](https://esahubble.org/images/heic1920a/). |
+| [PSZ1 G311.65-18.48](PSZ1-G311.65‐18.48) | 15:50:13.27 | -78:12:02.052 | 0.443 | PSZ1 1092; PSZ1-G311 | The galaxy cluster lenses the [Sunburst Arc](https://esahubble.org/images/heic1920a/). |
 | [RXC J0018.5+1626](RXC-J0018.5-1626) | 00:18:33.84 | +16:26:16.6 | 0.547 | WHL J001833.6+162616; ACT-CL J0018.5+1626; MCXC J0018.5+1626 | |
 | [RXC J0032.1+1808](RXC-J0032.1-1808) | 00:32:04.81 | +18:09:03.5 | 0.374 | PSZ1 G116.48-44.47; PSZ1 0427 | |
 | [RXC J0142.9+4438](RXC-J0142.9-4438) | 01:42:56.74 | +44:38:36.9 | 0.341 | PSZ1 G132.49-17.29; CIZA J0142.9+4438; MCXC J0142.9+4438 | |
