@@ -19,11 +19,12 @@ Image source: [esahubble.org](https://esahubble.org/images/heic1115a/). NASA, ES
 
 # Publications and models
 1. [Limousin et al. (2022)](#limousin-et-al-2022)
-2. [Richard et al. (2021)](#richard-et-al-2021)
-3. [Bergamini et al. (2019)](#bergamini-et-al-2019)
-4. [Bonamigo et al. (2018)](bonamigo-et-al-2018)
-5. [Caminha et al. (2017)](caminha-et-al-2017)
-6. [Cluster Lensing And Supernova survey with Hubble (CLASH)](#Cluster-Lensing-And-Supernova-survey-with-Hubble-CLASH)
+2. [Chen et al. (2021)](#Chen-et-al-2021)
+3. [Richard et al. (2021)](#richard-et-al-2021)
+4. [Bergamini et al. (2019)](#bergamini-et-al-2019)
+5. [Bonamigo et al. (2018)](bonamigo-et-al-2018)
+6. [Caminha et al. (2017)](caminha-et-al-2017)
+7. [Cluster Lensing And Supernova survey with Hubble (CLASH)](#Cluster-Lensing-And-Supernova-survey-with-Hubble-CLASH)
 
 
 ---
@@ -31,6 +32,10 @@ Image source: [esahubble.org](https://esahubble.org/images/heic1115a/). NASA, ES
 
 ## Limousin et al. (2022)
 [Limousin et al. (2022)](https://ui.adsabs.harvard.edu/abs/2022A%26A...664A..90L/abstract) developed and tested parametric two-clump, three-clump and four-clump models, which revisit the model by [Bergamini et al. (2019)](#bergamini-et-al-2019).
+
+
+## Chen et al. (2021)
+[Chen et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.504.2629C/abstract) constructed a gravitational lensing model of the galaxy cluster fine-tuned for accurately replicating the features of two lensed galaxies.
 
 ## Richard et al. (2021)
 Lens model by [Richard et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021A%26A...646A..83R/abstract). Model available [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/models/MACS1206/). 
