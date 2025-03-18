@@ -14,11 +14,16 @@
 
 # Publications and models
 1. [Richard et al. (2021)](#richard-et-al-2021)
-2. [CLASH](#CLASH-Zitrin-et-al-2015)
+2. [Caminha et al. (2019)](#Caminha-et-al-2019)
+3. [CLASH](#CLASH-Zitrin-et-al-2015)
 ---
 
 ## Richard et al. (2021)
 This model by [Richard et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021A%26A...646A..83R/abstract) is based on MUSE observations of the cluster. Model available [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/models/MACS0329/); project page [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/).
+
+
+## Caminha et al. (2019)
+[Caminha et al. (2019)](https://ui.adsabs.harvard.edu/abs/2019A%26A...632A..36C/abstract) carried out a detailed strong lensing analysis of a sub-sample of eight galaxy clusters of the [CLASH](#CLASH-Zitrin-et-al-2015) cluster sample. The lens models are listed as available for download [here](https://www.astro.rug.nl/~caminha/SL_models/) in the paper; the link appears defunct as of March 2025.
 
 ## CLASH: Zitrin et al. (2015)
 The cluster was analysed as part of the Cluster Lensing And Supernova survey with Hubble (CLASH) cluster sample. Model download [here](https://archive.stsci.edu/missions/hlsp/clash/macs0329/models/); model description by [Zitrin et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015ApJ...801...44Z/abstract); CLASH website [here](https://www.stsci.edu/~postman/CLASH/for_astronomers.html).
