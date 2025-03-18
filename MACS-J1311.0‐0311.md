@@ -16,9 +16,13 @@
 ---
 
 # Publications and models
-1. [CLASH](#CLASH-Zitrin-et-al-2015)
+1. [Caminha et al. (2019)](#Caminha-et-al-2019)
+2. [CLASH](#CLASH-Zitrin-et-al-2015)
 
 ---
+
+## Caminha et al. (2019)
+[Caminha et al. (2019)](https://ui.adsabs.harvard.edu/abs/2019A%26A...632A..36C/abstract) carried out a detailed strong lensing analysis of a sub-sample of eight galaxy clusters of the [CLASH](#CLASH-Zitrin-et-al-2015) cluster sample. The lens models are listed as available for download [here](https://www.astro.rug.nl/~caminha/SL_models/) in the paper; the link appears defunct as of March 2025.
 
 ## CLASH: Zitrin et al. (2015)
 The cluster was analysed as part of the Cluster Lensing And Supernova survey with Hubble (CLASH) cluster sample. Model download [here](https://archive.stsci.edu/missions/hlsp/clash/macs1311/models/); model description by [Zitrin et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015ApJ...801...44Z/abstract); CLASH website [here](https://www.stsci.edu/~postman/CLASH/for_astronomers.html).
