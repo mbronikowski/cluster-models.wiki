@@ -10,6 +10,7 @@ The project wiki is the primary database of the project. The primary goal of the
 | [1RXS J060313.4+421231](1RXS-J060313.4-421231) | 06:03:13.40 | +42:12:31.0 | 0.225 | **RXS J060313.4+4212** | |
 | [Abell 68](Abell-68) | 00:37:06.84 | +09:09:24.30 | 0.268 | SPIDERS 1_17014; NSCS J003706+090916; ZwCl 0034.4+0851; MCXC J0037.0+0909 | |
 | [Abell 209](Abell-209) | 01:31:53.00 | -13:36:34.00 | 0.209 | ACT-CL J0131.8-1336; MCXC J0131.8-1336; RBS 0211; PSZ2 G159.91-73.50 | |
+| [Abell 267](Abell-267) | 01:52:52.20 | +01:02:46.00 | 0.0596 | ZwCl 0151.5+0052; SDSS CE J028.239771+01.055582; SCL 034 NED03; RX J0152.7+0100 | |
 | [Abell 370](Abell-370) | 02:39:53.12 | -01:34:56.0 | 0.375 | NSCS J023955-013321; ZwCl 0237.2-0146; WHL J023953.1-013456; ACT-CL J0239-0134 | Hosted an archival [multiply-imaged supernova](https://ui.adsabs.harvard.edu/abs/2022Natur.611..256C/abstract) |
 | [Abell 383](Abell-383) | 02:48:03.39 | -03:31:45.23 | 0.191 | MCXC J0248.0-0332; RBS 0357; PSZ1 0604; PSZ1 G177.64-53.52 | |
 | [Abell 521](Abell-521) |  04:54:09.13 | -10:14:25.10 | 0.253 | ACT-CL J0454.1-1013; MCXC J0454.1-1014; RBS 0604; 1RXS J045409.6-101432 | |
