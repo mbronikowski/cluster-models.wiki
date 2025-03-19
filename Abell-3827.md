@@ -17,6 +17,7 @@
 1. [Massey et al. (2018)](#Massey-et-al-2018)
 2. [Massey et al. (2015)](#Massey-et-al-2015)
 3. [Mohammed et al. (2014)](#Mohammed-et-al-2014)
+4. [Carrasco et al. (2010)](#Carrasco-et-al-2010)
 
 ---
 
@@ -30,6 +31,9 @@
 
 ## Mohammed et al. (2014)
 [Mohammed et al. (2014)](https://ui.adsabs.harvard.edu/abs/2014MNRAS.439.2651M/abstract) constructed lens models of [Abell 1689](Abell-1689), [Abell 2218](Abell-2218) and Abell 3827.
+
+## Carrasco et al. (2010)
+[Carrasco et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010ApJ...715L.160C/abstract) constructed a gravitational lensing model of the cluster using Gemini South GMOS images.
 
 # Additional information
 
