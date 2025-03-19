@@ -23,8 +23,9 @@ Image sourced from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:S
 3. [Bergamini et al. (2023)](#bergamini-et-al-2023)
 4. [Richard et al. (2021)](#richard-et-al-2021)
 5. [Sebesta et al. (2019)](#Sebesta-et-al-2019)
-6. [Hubble Frontier Fields](#hubble-frontier-fields)
-7. [Mistele & Durakovic (2024)](#mistele--durakovic-2024)
+6. [Mahler et al. (2018)](#Mahler-et-al-2018)
+7. [Hubble Frontier Fields](#hubble-frontier-fields)
+8. [Mistele & Durakovic (2024)](#mistele--durakovic-2024)
 
 ---
 
@@ -42,6 +43,9 @@ This pre-_JWST_ model by [Richard et al. (2021)](https://ui.adsabs.harvard.edu/a
 
 ## Sebesta et al. (2019)
 [Sebesta et al. (2019)](https://ui.adsabs.harvard.edu/abs/2019MNRAS.488.3251S/abstract) constructed a free-form lens model using GRALE. 
+
+## Mahler et al. (2018)
+[Mahler et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.473..663M/abstract) constructed a parametric lens model using MUSE and [HFF](#Hubble-Frontier-Fields) observations.
 
 ## Hubble Frontier Fields
 The cluster was observed as part of the [Hubble Frontier Fields](https://outerspace.stsci.edu/display/HPR/HST+Frontier+Fields) program. Program data products available [here](https://archive.stsci.edu/prepds/frontier/); models available [here](https://archive.stsci.edu/pub/hlsp/frontier/abell2744/models/); acknowledgement information [here](https://archive.stsci.edu/prepds/frontier/lensmodels/).
