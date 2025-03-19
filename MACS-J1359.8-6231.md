@@ -15,11 +15,15 @@
 
 # Publications and models
 1. [Zitrin et al. (2011)](#zitrin-et-al-2011)
+2. [Franx et al. (1997)](#franx-et-al-1997)
 
 ---
 
 ## Zitrin et al. (2011)
 The cluster was modeled by [Zitrin et al. (2011)](https://ui.adsabs.harvard.edu/abs/2011MNRAS.413.1753Z/abstract).
+
+## Franx et al. (1997)
+[Franx et al. (1997)](https://ui.adsabs.harvard.edu/abs/1997ApJ...486L..75F/abstract) describe a lens model of the galaxy cluster.
 
 # Additional information
 
