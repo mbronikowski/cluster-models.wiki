@@ -15,12 +15,15 @@
 
 # Publications and models
 1. [CLASH](#CLASH-Zitrin-et-al-2015)
+2. [Smith et al. (2005)](#Smith-et-al-2005)
 
 ---
 
 ## CLASH: Zitrin et al. (2015)
 The cluster was analysed as part of the Cluster Lensing And Supernova survey with Hubble (CLASH) cluster sample. Model download [here](https://archive.stsci.edu/missions/hlsp/clash/a209/models/); model description by [Zitrin et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015ApJ...801...44Z/abstract); CLASH website [here](https://www.stsci.edu/~postman/CLASH/for_astronomers.html).
 
+## Smith et al. (2005)
+[Smith et al. (2005)](https://ui.adsabs.harvard.edu/abs/2005MNRAS.359..417S/abstract) constructed a lens model of the cluster.
 
 # Additional information
 
