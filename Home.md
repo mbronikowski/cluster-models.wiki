@@ -126,7 +126,7 @@ The project wiki is the primary database of the project. The primary goal of the
 | [SDSS J1156+1911](SDSS-J1156-1911) | 11:56:06 | +19:11:12.68 | 0.5454  | | |
 | [SDSS J1207+5254](SDSS-J1207-5254) | 12:07:36 | +52:54:58.20 | 0.275   | | |
 | [SDSS J1209+2640](SDSS-J1209-2640) | 12:09:24 | +26:40:46.50 | 0.5606  | | | 	
-| [SDSS J1226+2152](SDSS-J1226-2152) | 12:26:51.74 | +21:52:25.57 | 0.430 | SDSS J1226+2149; WHL J122651.1+214952; PSZ2 G254.92+82.31; PSZ2 1173 | This cluster consists of two lensing fields separated by 2.5'. |
+| [SDSS J1226+2152](SDSS-J1226-2152) | 12:26:51.74 | +21:52:25.57 | 0.430 | SDSS J1226+2149; WHL J122651.1+214952; PSZ2 G254.92+82.31; PSZ2 1173 | The field includes two strong lensing cluster cores separated by 2.5'. |
 | [SDSS J1326+4806](SDSS-J1326-4806) | 13:26:00.01 | +48:06:43.53 | 0.396 | | The cluster has a background multiply-imaged quasar. |
 | [SDSS J1329+2243](SDSS-J1329-2243) | 13:29:34 | +22:43:00.24 | 0.4427  | | | 	
 | [SDSS J1336-0331](SDSS-J1336‐0331) | 13:36:00 | -03:31:28.63 | 0.1763  | | |
