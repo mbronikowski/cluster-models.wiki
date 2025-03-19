@@ -16,6 +16,7 @@
 # Publications and models
 1. [Mohammed et al. (2014)](#Mohammed-et-al-2014)
 2. [LoCuSS](LoCuSS)
+3. [Smith et al. (2005)](#Smith-et-al-2005)
 
 ---
 
@@ -25,6 +26,8 @@
 ## LoCuSS
 The cluster was studied by the Local Cluster Substructure Survey (LoCuSS). [Model description](https://ui.adsabs.harvard.edu/abs/2010MNRAS.404..325R/abstract). [Program website](https://www.sr.bham.ac.uk/locuss/home.php). Model download available on the [Lenstool](https://projets.lam.fr/projects/lenstool/wiki) webpage.
 
+## Smith et al. (2005)
+[Smith et al. (2005)](https://ui.adsabs.harvard.edu/abs/2005MNRAS.359..417S/abstract) constructed a lens model of the cluster.
 
 # Additional information
 
