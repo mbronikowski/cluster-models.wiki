@@ -21,8 +21,9 @@ Image from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gravitati
 1. [Niemiec et al. (2023)](#niemiec-et-al-2023)
 2. [Ghosh et al. (2021)](#Ghosh-et-al-2021)
 3. [Richard et al. (2021)](#richard-et-al-2021)
-4. [Hubble Frontier Fields](#hubble-frontier-fields)
-5. [Richard et al. (2010)](#Richard-et-al-2010)
+4. [Lagatutta et al. (2017)](#Lagatutta-et-al-2017)
+5. [Hubble Frontier Fields](#hubble-frontier-fields)
+6. [Richard et al. (2010)](#Richard-et-al-2010)
 
 ---
 ## Niemiec et al. (2023)
@@ -33,6 +34,9 @@ Model by [Niemiec et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023MNRAS.524
 
 ## Richard et al. (2021)
 This pre-_JWST_ model by [Richard et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021A%26A...646A..83R/abstract) is based on MUSE observations of the cluster. Model available [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/models/A370/); project page [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/).
+
+## Lagatutta et al. (2017)
+The cluster was modeled using MUSE and HST data by [Lagatutta et al. (2017)](https://ui.adsabs.harvard.edu/abs/2017MNRAS.469.3946L/abstract).
 
 ## Hubble Frontier Fields
 The cluster was observed as part of the [Hubble Frontier Fields](https://outerspace.stsci.edu/display/HPR/HST+Frontier+Fields) program. Program data products available [here](https://archive.stsci.edu/prepds/frontier/); models available [here](https://archive.stsci.edu/pub/hlsp/frontier/abell370/models/); acknowledgement information [here](https://archive.stsci.edu/prepds/frontier/lensmodels/).
