@@ -17,6 +17,7 @@
 1. [CLASH](#CLASH-Zitrin-et-al-2015)
 2. [Newman et al. (2011)](Newman-et-al-2011)
 3. [LoCuSS](LoCuSS)
+4. [Smith et al. (2005)](#Smith-et-al-2005)
 ---
 
 ## CLASH: Zitrin et al. (2015)
@@ -28,6 +29,8 @@ The cluster was modeled gravitationally by [Newman et al. (2011)(https://ui.adsa
 ## LoCuSS
 The cluster was studied by the Local Cluster Substructure Survey. Model description by [Richard et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010MNRAS.404..325R/abstract). [Program website](https://www.sr.bham.ac.uk/locuss/home.php). 
 
+## Smith et al. (2005)
+[Smith et al. (2005)](https://ui.adsabs.harvard.edu/abs/2005MNRAS.359..417S/abstract) constructed a lens model of the cluster.
 
 # Additional information
 
