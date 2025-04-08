@@ -34,7 +34,7 @@ The cluster was analysed as part of the Cluster Lensing And Supernova survey wit
 
 # Additional information
 
-
+Hosted the multiply-imaged [SN 2022riv](https://ui.adsabs.harvard.edu/abs/2022TNSAN.169....1K/abstract).
 
 # Comments & Discussion
 
