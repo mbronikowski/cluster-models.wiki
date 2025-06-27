@@ -14,10 +14,15 @@
 ---
 
 # Publications and models
-1. [CLASH](#CLASH-Zitrin-et-al-2015)
-2. [Limousin et al. (2010)](#Limousin-et-al-2010)
+1. [CAnadian NIRISS Unbiased Cluster Survey (CANUCS)](#CAnadian-NIRISS-Unbiased-Cluster-Survey-CANUCS)
+2. [CLASH](#CLASH-Zitrin-et-al-2015)
+3. [Limousin et al. (2010)](#Limousin-et-al-2010)
 
 ---
+
+## CAnadian NIRISS Unbiased Cluster Survey (CANUCS)
+The cluster was studied as part of the CAnadian NIRISS Unbiased Cluster Survey (CANUCS) program. Program overview & webpage [here](https://niriss.github.io/index.html). Data Release 1 [here](https://niriss.github.io/data_release1.html); lens models [here](https://www.canfar.net/storage/vault/list/canucs/CANUCS_DR1/lensing). Program MAST webpage [here](https://archive.stsci.edu/hlsp/canucs).
+
 
 ## CLASH: Zitrin et al. (2015)
 The cluster was analysed as part of the Cluster Lensing And Supernova survey with Hubble (CLASH) cluster sample. Model download [here](https://archive.stsci.edu/missions/hlsp/clash/macs1423/models/); model description by [Zitrin et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015ApJ...801...44Z/abstract); CLASH website [here](https://www.stsci.edu/~postman/CLASH/for_astronomers.html).
