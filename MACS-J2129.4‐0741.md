@@ -16,11 +16,16 @@
 ---
 
 # Publications and models
-1. [Jauzac et al. (2021)](#Jauzac-et-al-2021)
-2. [Caminha et al. (2019)](#Caminha-et-al-2019)
-3. [CLASH](#CLASH-Zitrin-et-al-2015)
+1. [Strong LensIng and Cluster Evolution (SLICE)](#Strong-LensIng-and-Cluster-Evolution-SLICE)
+2. [Jauzac et al. (2021)](#Jauzac-et-al-2021)
+3. [Caminha et al. (2019)](#Caminha-et-al-2019)
+4. [CLASH](#CLASH-Zitrin-et-al-2015)
 
 ---
+
+##  Strong LensIng and Cluster Evolution (SLICE)
+
+The cluster was modelled by [Cerny et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025arXiv250317498C/abstract) as part of the Strong LensIng and Cluster Evolution (SLICE) program. The model will be released on the [Strong Lensing Cluster Atlas Data Base at LAM](https://data.lam.fr/sl-cluster-atlas/home). 
 
 ## Jauzac et al. (2021)
 [Jauzac et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.508.1206J/abstract) created a strong lensing model of this cluster using HST photometry and VLT/MUSE spectroscopy. The data underlying this article will be shared on reasonable request to the corresponding author.
