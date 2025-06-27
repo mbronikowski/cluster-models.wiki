@@ -14,9 +14,14 @@
 ---
 
 # Publications and models
-1. [Hsu et al. (2013)](#hsu-et-al-2013)
+1. [Strong LensIng and Cluster Evolution (SLICE)](#Strong-LensIng-and-Cluster-Evolution-SLICE)
+2. [Hsu et al. (2013)](#hsu-et-al-2013)
 
 ---
+
+##  Strong LensIng and Cluster Evolution (SLICE)
+
+The cluster was modelled by [Cerny et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025arXiv250317498C/abstract) as part of the Strong LensIng and Cluster Evolution (SLICE) program. The model will be released on the [Strong Lensing Cluster Atlas Data Base at LAM](https://data.lam.fr/sl-cluster-atlas/home). 
 
 ## Hsu et al. (2013)
 The cluster was modeled by [Hsu et al. (2013)](https://ui.adsabs.harvard.edu/abs/2013MNRAS.429..833H/abstract).
