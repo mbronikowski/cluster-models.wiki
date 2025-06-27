@@ -20,13 +20,18 @@ Image sourced from: [esahubble.org](https://esahubble.org/images/heic1505b/), cr
 ---
 
 # Publications and models
-1. [Schuldt et al. (2024)](#Schuldt-et-al-2024)
-2. [Zitrin (2021)](#Zitrin-2021)
-3. [Grillo et al. (2016)](#Grillo-et-al-2016)
-4. [Hubble Frontier Fields](#Hubble-Frontier-Fields)
-5. [CLASH](#CLASH-Zitrin-et-al-2015)
+1. [CAnadian NIRISS Unbiased Cluster Survey (CANUCS)](#CAnadian-NIRISS-Unbiased-Cluster-Survey-CANUCS)
+2. [Schuldt et al. (2024)](#Schuldt-et-al-2024)
+3. [Zitrin (2021)](#Zitrin-2021)
+4. [Grillo et al. (2016)](#Grillo-et-al-2016)
+5. [Hubble Frontier Fields](#Hubble-Frontier-Fields)
+6. [CLASH](#CLASH-Zitrin-et-al-2015)
 
 ---
+
+
+## CAnadian NIRISS Unbiased Cluster Survey (CANUCS)
+The cluster was studied as part of the CAnadian NIRISS Unbiased Cluster Survey (CANUCS) program. Program overview & webpage [here](https://niriss.github.io/index.html). Data Release 1 [here](https://niriss.github.io/data_release1.html); lens models [here](https://www.canfar.net/storage/vault/list/canucs/CANUCS_DR1/lensing). Program MAST webpage [here](https://archive.stsci.edu/hlsp/canucs).
 
 ## Schuldt et al. (2024)
 Model by [Schuldt et al. (2024)](https://ui.adsabs.harvard.edu/abs/2024A%26A...689A..42S/abstract) using VLT/MUSE observations. Model available [here](https://www.fe.infn.it/astro/lensing/M1149_Schuldt2024/). See also model list on [this page](https://www.fe.infn.it/astro/lensing/).
