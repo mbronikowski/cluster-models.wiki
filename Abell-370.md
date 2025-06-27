@@ -18,14 +18,20 @@ Image from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gravitati
 ---
 
 # Publications and models
-1. [Niemiec et al. (2023)](#niemiec-et-al-2023)
-2. [Ghosh et al. (2021)](#Ghosh-et-al-2021)
-3. [Richard et al. (2021)](#richard-et-al-2021)
-4. [Lagatutta et al. (2017)](#Lagatutta-et-al-2017)
-5. [Hubble Frontier Fields](#hubble-frontier-fields)
-6. [Richard et al. (2010)](#Richard-et-al-2010)
+1. [CAnadian NIRISS Unbiased Cluster Survey (CANUCS)](#CAnadian-NIRISS-Unbiased-Cluster-Survey-CANUCS)
+2. [Niemiec et al. (2023)](#niemiec-et-al-2023)
+3. [Ghosh et al. (2021)](#Ghosh-et-al-2021)
+4. [Richard et al. (2021)](#richard-et-al-2021)
+5. [Lagatutta et al. (2017)](#Lagatutta-et-al-2017)
+6. [Hubble Frontier Fields](#hubble-frontier-fields)
+7. [Richard et al. (2010)](#Richard-et-al-2010)
 
 ---
+
+## CAnadian NIRISS Unbiased Cluster Survey (CANUCS)
+The cluster was studied as part of the CAnadian NIRISS Unbiased Cluster Survey (CANUCS) program. Program overview & webpage [here](https://niriss.github.io/index.html). Data Release 1 [here](https://niriss.github.io/data_release1.html); lens models [here](https://www.canfar.net/storage/vault/list/canucs/CANUCS_DR1/lensing). Program MAST webpage [here](https://archive.stsci.edu/hlsp/canucs). Model overview for Abell 370 by [Gledhill et al. (2024)](https://ui.adsabs.harvard.edu/abs/2024ApJ...973...77G/abstract).
+
+
 ## Niemiec et al. (2023)
 Model by [Niemiec et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023MNRAS.524.2883N/abstract) based on observations from the Beyond Ultra-deep Frontier Fields And Legacy Observations (BUFFALO) program (program page [here](https://buffalo.ipac.caltech.edu/); MAST webpage [here](https://archive.stsci.edu/hlsp/buffalo)). Lens models for Abell 370 are available for direct download using the curl shell script [here](https://archive.stsci.edu/hlsps/buffalo/download_scripts/hlsp_buffalo_hst_multi_abell370_multi_v1.0_catalogs-download.sh). Curl scripts for individual model types are also available on the MAST webpage.
 
