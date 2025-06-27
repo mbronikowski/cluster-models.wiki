@@ -53,6 +53,7 @@ The project wiki is the primary database of the project. The primary goal of the
 | [eMACS J0252.4-2100](eMACS-J0252.4‐2100) | 02:52:27.41 | -21:00:50.68 | 0.703 |  ACT-CL J0252.4-2100; SPT-CL J0252-2100 | |
 | [eMACSJ1341.9-2442](eMACSJ1341.9‐2442) | 13:41:54.0 | -24:42:00 | 0.835 | | |
 | [MACS J0025.4-1222](MACS-J0025.4‐1222) | 00:25:29.38 | -12:22:37.1 | 0.584 | CDGS 37; ACT-CL J0025.4-1222; MCXC J0025.4-1222 | |
+| [MACS J0027.8+2616](MACS-J0027.8-2616) | 00:27:45.8 | +26:16:26.3 | 0.365 | SPIDERS 2_08798; WHL J002745.8+261626; RM J002743.6+261621.3; CODEX WL 225598 | |
 | [MACS J0035.4‐2015](MACS-J0035.4‐2015) | 00:35:26.16 | -20:15:44.3 | 0.352 | WHL J003526.2-201544; SPT-CL J0035-2015; ACT-CL J0035.4-2015; MCXC J0035.4-2015 | The cluster has a background multiply-imaged quasar. |
 | [MACS J0138.0-2155](MACS-J0138.0‐2155) | 01:38:00.0 | -21:55:00 | 0.338 | | Hosted two multiply imaged supernovae: ["SN Requiem"](https://ui.adsabs.harvard.edu/abs/2021NatAs...5.1118R/abstract) and ["SN Encore"](https://ui.adsabs.harvard.edu/abs/2024ApJ...967L..37P/abstract) |
 | [MACS J0159.8‐0849](MACS-J0159.8‐0849) | 01:59:49.33 | -08:49:58.9 | 0.405 | CDGS 21; WHL J015949.3-084959; MCXC J0159.8-0850; PSZRX G167.59-65.58 | |
