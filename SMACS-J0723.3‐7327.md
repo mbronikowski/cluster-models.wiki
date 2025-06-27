@@ -27,7 +27,7 @@ Image sourced from [Wikimedia](https://commons.wikimedia.org/wiki/File:Webb%27s_
 ---
 
 ## Mahler et al. (2023)
-The cluster was modelled by [Mahler et al. (2023)][https://ui.adsabs.harvard.edu/abs/2023ApJ...945...49M/abstract]. The model is available on the [SL Cluster Atlas](https://data.lam.fr/sl-cluster-atlas/home).
+The cluster was modelled by [Mahler et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023ApJ...945...49M/abstract). The model is available on the [SL Cluster Atlas](https://data.lam.fr/sl-cluster-atlas/home).
 
 ## Caminha et al. (2022)
 Model by [Caminha et al. (2022)](https://ui.adsabs.harvard.edu/abs/2022A%26A...666L...9C/abstract), which incorporates _HST_, _JWST_ and MUSE/VLT data. Model available for download [here](https://cdsarc.cds.unistra.fr/ftp/J/A+A/666/L9/) (CDS page [here](http://cdsarc.u-strasbg.fr/viz-bin/cat/J/A+A/666/L9)). 
