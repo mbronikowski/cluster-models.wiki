@@ -19,19 +19,24 @@ Image sourced from [Wikimedia](https://commons.wikimedia.org/wiki/File:Color_ima
 
 # Publications and models
 1. [Perera et al. (2025)](#Perera-et-al-2025)
-2. [Bergamini et al. (2023)](#bergamini-et-al-2023)
-3. [Limousin et al. (2022)](#limousin-et-al-2022)
-4. [Bergamini et al. (2021)](#bergamini-et-al-2021)
-5. [Richard et al. (2021)](#richard-et-al-2021)
-6. [Bergamini et al. (2019)](#bergamini-et-al-2019)
-7. [Bonamigo et al. (2018)](bonamigo-et-al-2018)
-8. [Caminha et al. (2017)](caminha-et-al-2017)
-9. [Hubble Frontier Fields](hubble-frontier-fields)
-10. [CLASH](#CLASH-Zitrin-et-al-2015)
+2. [CAnadian NIRISS Unbiased Cluster Survey (CANUCS)](#CAnadian-NIRISS-Unbiased-Cluster-Survey-CANUCS)
+3. [Bergamini et al. (2023)](#bergamini-et-al-2023)
+4. [Limousin et al. (2022)](#limousin-et-al-2022)
+5. [Bergamini et al. (2021)](#bergamini-et-al-2021)
+6. [Richard et al. (2021)](#richard-et-al-2021)
+7. [Bergamini et al. (2019)](#bergamini-et-al-2019)
+8. [Bonamigo et al. (2018)](bonamigo-et-al-2018)
+9. [Caminha et al. (2017)](caminha-et-al-2017)
+10. [Hubble Frontier Fields](hubble-frontier-fields)
+11. [CLASH](#CLASH-Zitrin-et-al-2015)
 ---
 
 ## Perera et al. (2025)
 The cluster was studied by [Perera et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025MNRAS.536.2690P/abstract). Data generated from this article will be shared upon reasonable request to the corresponding author.
+
+
+## CAnadian NIRISS Unbiased Cluster Survey (CANUCS)
+The cluster was studied as part of the CAnadian NIRISS Unbiased Cluster Survey (CANUCS) program. Program overview & webpage [here](https://niriss.github.io/index.html). Data Release 1 [here](https://niriss.github.io/data_release1.html); lens models [here](https://www.canfar.net/storage/vault/list/canucs/CANUCS_DR1/lensing). Program MAST webpage [here](https://archive.stsci.edu/hlsp/canucs). Model overview for MACS J0416.1‐2403 by [Rihtaršič et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025A%26A...696A..15R/abstract).
 
 ## Bergamini et al. (2023)
 Lens model by [Bergamini et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023A%26A...674A..79B/abstract), model available for download [here](https://www.fe.infn.it/astro/lensing/M0416_Bergamini22/). Incorporates MUSE/VLT data.
