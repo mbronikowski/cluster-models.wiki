@@ -14,10 +14,15 @@
 ---
 
 # Publications and models
-1. [Richard et al. (2007)](#Richard-et-al-2007)
-2. [Smith et al. (2005)](#Smith-et-al-2005)
+1. [Strong LensIng and Cluster Evolution (SLICE)](#Strong-LensIng-and-Cluster-Evolution-SLICE)
+2. [Richard et al. (2007)](#Richard-et-al-2007)
+3. [Smith et al. (2005)](#Smith-et-al-2005)
 
 ---
+
+##  Strong LensIng and Cluster Evolution (SLICE)
+
+The cluster was modelled by [Cerny et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025arXiv250317498C/abstract) as part of the Strong LensIng and Cluster Evolution (SLICE) program. The model will be released on the [Strong Lensing Cluster Atlas Data Base at LAM](https://data.lam.fr/sl-cluster-atlas/home). 
 
 ## Richard et al. (2007)
 The cluster was studied by [Richard et al. (2007)](https://ui.adsabs.harvard.edu/abs/2007ApJ...662..781R/abstract). The lens model is available for download on the [Lenstool website](https://projets.lam.fr/projects/lenstool/wiki). 
