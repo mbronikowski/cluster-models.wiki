@@ -14,9 +14,13 @@
 ---
 
 # Publications and models
-1. [Reionization Lensing Cluster Survey (RELICS)](#Reionization-Lensing-Cluster-Survey-RELICS)
+1. [CAnadian NIRISS Unbiased Cluster Survey (CANUCS)](#CAnadian-NIRISS-Unbiased-Cluster-Survey-CANUCS)
+2. [Reionization Lensing Cluster Survey (RELICS)](#Reionization-Lensing-Cluster-Survey-RELICS)
 
 ---
+
+## CAnadian NIRISS Unbiased Cluster Survey (CANUCS)
+The cluster was studied as part of the CAnadian NIRISS Unbiased Cluster Survey (CANUCS) program. Program overview & webpage [here](https://niriss.github.io/index.html). Data Release 1 [here](https://niriss.github.io/data_release1.html); lens models [here](https://www.canfar.net/storage/vault/list/canucs/CANUCS_DR1/lensing). Program MAST webpage [here](https://archive.stsci.edu/hlsp/canucs). Model overview for MACS J0417.5‐1154 by [Asada et al. (2024)](https://ui.adsabs.harvard.edu/abs/2024MNRAS.52711372A/abstract).
 
 ## Reionization Lensing Cluster Survey (RELICS)
 The cluster was observed as part of the Reionization Lensing Cluster Survey (RELICS) program ([Coe et al. 2019](https://ui.adsabs.harvard.edu/abs/2019ApJ...884...85C/abstract)). Program page [here](https://relics.stsci.edu/), MAST webpage [here](https://archive.stsci.edu/hlsp/relics). Lens models available [here](https://archive.stsci.edu/hlsps/relics/macs0417m11/models/). Model description: [Mahler et al. (2019)](https://ui.adsabs.harvard.edu/abs/2019ApJ...873...96M/abstract).
