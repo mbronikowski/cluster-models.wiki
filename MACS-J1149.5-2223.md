@@ -31,7 +31,7 @@ Image sourced from: [esahubble.org](https://esahubble.org/images/heic1505b/), cr
 
 
 ## CAnadian NIRISS Unbiased Cluster Survey (CANUCS)
-The cluster was studied as part of the CAnadian NIRISS Unbiased Cluster Survey (CANUCS) program. Program overview & webpage [here](https://niriss.github.io/index.html). Data Release 1 [here](https://niriss.github.io/data_release1.html); lens models [here](https://www.canfar.net/storage/vault/list/canucs/CANUCS_DR1/lensing). Program MAST webpage [here](https://archive.stsci.edu/hlsp/canucs).
+The cluster was studied as part of the CAnadian NIRISS Unbiased Cluster Survey (CANUCS) program. Program overview & webpage [here](https://niriss.github.io/index.html). Data Release 1 [here](https://niriss.github.io/data_release1.html); lens models [here](https://www.canfar.net/storage/vault/list/canucs/CANUCS_DR1/lensing). Program MAST webpage [here](https://archive.stsci.edu/hlsp/canucs). The DR1 model is preliminary.
 
 ## Schuldt et al. (2024)
 Model by [Schuldt et al. (2024)](https://ui.adsabs.harvard.edu/abs/2024A%26A...689A..42S/abstract) using VLT/MUSE observations. Model available [here](https://www.fe.infn.it/astro/lensing/M1149_Schuldt2024/). See also model list on [this page](https://www.fe.infn.it/astro/lensing/).
