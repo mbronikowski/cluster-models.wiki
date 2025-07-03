@@ -18,7 +18,7 @@ _Please add your program here if you do not see it listed._
 
 [ALMA Lensing Cluster Survey (ALCS)](https://www.ioa.s.u-tokyo.ac.jp/ALCS/)
 
-[The CAnadian NIRISS Unbiased Cluster Survey](https://niriss.github.io/)
+[The CAnadian NIRISS Unbiased Cluster Survey (CANUCS)](https://niriss.github.io/)
 
 [_JWST_ Prime Extragalactic Areas for Reionization and Lensing Science (PEARLS)](https://sites.google.com/view/jwstpearls)
 
