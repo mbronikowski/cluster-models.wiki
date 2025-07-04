@@ -14,9 +14,13 @@
 ---
 
 # Publications and models
-1. [Reionization Lensing Cluster Survey (RELICS)](#Reionization-Lensing-Cluster-Survey-RELICS)
+1. [Somma et al. (2025)](Somma-et-al-2025)
+2. [Reionization Lensing Cluster Survey (RELICS)](#Reionization-Lensing-Cluster-Survey-RELICS)
 
 ---
+
+## Somma et al. (2025)
+[Somma et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025A%26A...698A.161S/abstract) presented a strong lensing model of the cluster which incorporates MUSE spectroscopic data.
 
 ## Reionization Lensing Cluster Survey (RELICS)
 The cluster was observed as part of the Reionization Lensing Cluster Survey (RELICS) program ([Coe et al. 2019](https://ui.adsabs.harvard.edu/abs/2019ApJ...884...85C/abstract)). Program page [here](https://relics.stsci.edu/), MAST webpage [here](https://archive.stsci.edu/hlsp/relics). Lens models available [here](https://archive.stsci.edu/hlsps/relics/macs0035m20/models/). 
