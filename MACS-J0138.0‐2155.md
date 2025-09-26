@@ -15,11 +15,16 @@
 
 # Publications and models
 
-1. [Acebron et al. (2025)](#acebron-et-al-2025)
-2. [Rodney et al. (2021)](#rodney-et-al-2021)
-3. [Newman et al. (2018)](#newman-et-al-2018)
+1. [Suyu et al. (2025)](#suyu-et-al-2025)
+2. [Acebron et al. (2025)](#acebron-et-al-2025)
+3. [Rodney et al. (2021)](#rodney-et-al-2021)
+4. [Newman et al. (2018)](#newman-et-al-2018)
 
 ---
+
+## Suyu et al. (2025)
+[Suyu et al. (2025)](https://ui.adsabs.harvard.edu/abs/arXiv:2509.12319) presented strong lensing analysis of the cluster with seven modeling approaches using six different software. They present a measurement of H0 along with [Pierel et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025arXiv250912301P/abstract) and forecasts for the reappearances of SN Requiem and SN Encore.
+
 
 ## Acebron et al. (2025)
 [Acebron et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025A%26A...699A.101A/abstract) presented a lensing analysis of the cluster which incorporates JWST and VLT/MUSE data.
@@ -34,7 +39,7 @@
 
 # Additional information
 
-Two multiply-imaged supernovae were found lensed by this cluster, both Type Ia SNe in the same galaxy MRG-M0138: "SN Requiem" [(Rodney et al., 2021)](https://ui.adsabs.harvard.edu/abs/2021NatAs...5.1118R/abstract) and "SN Encore" [(Pierel et al. (2024)](https://ui.adsabs.harvard.edu/abs/2024ApJ...967L..37P/abstract). 
+Two multiply-imaged supernovae were found lensed by this cluster, likely both Type Ia SNe in the same galaxy MRG-M0138: "SN Requiem" [(Rodney et al., 2021)](https://ui.adsabs.harvard.edu/abs/2021NatAs...5.1118R/abstract) and "SN Encore" [(Pierel et al. (2024)](https://ui.adsabs.harvard.edu/abs/2024ApJ...967L..37P/abstract). 
 
 # Comments & Discussion
 
