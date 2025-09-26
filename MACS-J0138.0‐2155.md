@@ -23,7 +23,7 @@
 ---
 
 ## Suyu et al. (2025)
-[Suyu et al. (2025)](https://ui.adsabs.harvard.edu/abs/arXiv:2509.12319) presented strong lensing analysis of the cluster with seven modeling approaches using six different software. They present a measurement of H0 along with [Pierel et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025arXiv250912301P/abstract) and forecasts for the reappearances of SN Requiem and SN Encore.
+[Suyu et al. (2025)](https://ui.adsabs.harvard.edu/abs/arXiv:2509.12319) presented strong lensing analysis of the cluster with seven modeling approaches using six different software. They present a time-delay cosmography measurement of H0 with supernova Encore along with [Pierel et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025arXiv250912301P/abstract), as well as forecasts for the reappearances of SN Requiem and SN Encore.
 
 
 ## Acebron et al. (2025)
