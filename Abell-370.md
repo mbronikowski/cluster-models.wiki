@@ -18,15 +18,19 @@ Image from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gravitati
 ---
 
 # Publications and models
-1. [CAnadian NIRISS Unbiased Cluster Survey (CANUCS)](#CAnadian-NIRISS-Unbiased-Cluster-Survey-CANUCS)
-2. [Niemiec et al. (2023)](#niemiec-et-al-2023)
-3. [Ghosh et al. (2021)](#Ghosh-et-al-2021)
-4. [Richard et al. (2021)](#richard-et-al-2021)
-5. [Lagatutta et al. (2017)](#Lagatutta-et-al-2017)
-6. [Hubble Frontier Fields](#hubble-frontier-fields)
-7. [Richard et al. (2010)](#Richard-et-al-2010)
+1. [Diego et al. (2025)](#diego-et-al-2025)
+2. [CAnadian NIRISS Unbiased Cluster Survey (CANUCS)](#CAnadian-NIRISS-Unbiased-Cluster-Survey-CANUCS)
+3. [Niemiec et al. (2023)](#niemiec-et-al-2023)
+4. [Ghosh et al. (2021)](#Ghosh-et-al-2021)
+5. [Richard et al. (2021)](#richard-et-al-2021)
+6. [Lagatutta et al. (2017)](#Lagatutta-et-al-2017)
+7. [Hubble Frontier Fields](#hubble-frontier-fields)
+8. [Richard et al. (2010)](#Richard-et-al-2010)
 
 ---
+
+## Diego et al. (2025)
+[Diego et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025arXiv250611207D/abstract) present a strong lensing mass model of the galaxy cluster.
 
 ## CAnadian NIRISS Unbiased Cluster Survey (CANUCS)
 The cluster was studied as part of the CAnadian NIRISS Unbiased Cluster Survey (CANUCS) program. Program overview & webpage [here](https://niriss.github.io/index.html). Data Release 1 [here](https://niriss.github.io/data_release1.html); lens models [here](https://www.canfar.net/storage/vault/list/canucs/CANUCS_DR1/lensing). Program MAST webpage [here](https://archive.stsci.edu/hlsp/canucs). Model overview for Abell 370 by [Gledhill et al. (2024)](https://ui.adsabs.harvard.edu/abs/2024ApJ...973...77G/abstract).
