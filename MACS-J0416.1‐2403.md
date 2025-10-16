@@ -18,18 +18,22 @@ Image sourced from [Wikimedia](https://commons.wikimedia.org/wiki/File:Color_ima
 ---
 
 # Publications and models
-1. [Perera et al. (2025)](#Perera-et-al-2025)
-2. [CAnadian NIRISS Unbiased Cluster Survey (CANUCS)](#CAnadian-NIRISS-Unbiased-Cluster-Survey-CANUCS)
-3. [Bergamini et al. (2023)](#bergamini-et-al-2023)
-4. [Limousin et al. (2022)](#limousin-et-al-2022)
-5. [Bergamini et al. (2021)](#bergamini-et-al-2021)
-6. [Richard et al. (2021)](#richard-et-al-2021)
-7. [Bergamini et al. (2019)](#bergamini-et-al-2019)
-8. [Bonamigo et al. (2018)](bonamigo-et-al-2018)
-9. [Caminha et al. (2017)](caminha-et-al-2017)
-10. [Hubble Frontier Fields](hubble-frontier-fields)
-11. [CLASH](#CLASH-Zitrin-et-al-2015)
+1. [Limousin et al. (2025)](#limousin-et-al-2025)
+2. [Perera et al. (2025)](#Perera-et-al-2025)
+3. [CAnadian NIRISS Unbiased Cluster Survey (CANUCS)](#CAnadian-NIRISS-Unbiased-Cluster-Survey-CANUCS)
+4. [Bergamini et al. (2023)](#bergamini-et-al-2023)
+5. [Limousin et al. (2022)](#limousin-et-al-2022)
+6. [Bergamini et al. (2021)](#bergamini-et-al-2021)
+7. [Richard et al. (2021)](#richard-et-al-2021)
+8. [Bergamini et al. (2019)](#bergamini-et-al-2019)
+9. [Bonamigo et al. (2018)](bonamigo-et-al-2018)
+10. [Caminha et al. (2017)](caminha-et-al-2017)
+11. [Hubble Frontier Fields](hubble-frontier-fields)
+12. [CLASH](#CLASH-Zitrin-et-al-2015)
 ---
+
+## Limousin et al. (2025)
+[Limousin et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025arXiv250616034L/abstract) modeled the cluster using JWST data. The model is available on the [LAM Strong Lensing Cluster Atlas Database](https://data.lam.fr/sl-cluster-atlas/home) under [this link](https://data.lam.fr/sl-cluster-atlas/search/result/model?s=111&a=2;3;1;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23;24;25;26&c=2::eq::MACSJ0416.1-2403).
 
 ## Perera et al. (2025)
 The cluster was studied by [Perera et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025MNRAS.536.2690P/abstract). Data generated from this article will be shared upon reasonable request to the corresponding author.
