@@ -20,7 +20,7 @@
 ---
 
 ## MUSE/VLT
-The cluster was modeled using MUSE/VLT data and published on [Johan Richard's page](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/) (mass model [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/models/A2667/)), but has not been described in a publication (as of September 2024). See also [Richard et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021A%26A...646A..83R/abstract) and [Thai et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023A%26A...678A.139T/abstract). 
+The cluster was modeled using MUSE/VLT data and published on [Johan Richard's page](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/) (mass model [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/models/A2667/)). Model reference: [Thai et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023A%26A...678A.139T/abstract). Also listed in the [SL Cluster Atlas Database](https://data.lam.fr/sl-cluster-atlas/home).
 
 
 
