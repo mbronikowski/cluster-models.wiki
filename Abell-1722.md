@@ -19,7 +19,7 @@
 ---
 
 ## Zitrin 2017
-The cluster was modeled by [Zitrin (2017)](https://ui.adsabs.harvard.edu/abs/2017ApJ...834...45Z/abstract).
+The cluster was modeled by [Zitrin (2017)](https://ui.adsabs.harvard.edu/abs/2017ApJ...834...45Z/abstract). As of 2025, the [FTP download](ftp://wise-ftp.tau.ac.il/pub/adiz/MACS1319/) link appears defunct. 
 
 
 # Additional information
