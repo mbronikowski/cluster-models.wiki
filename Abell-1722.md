@@ -14,7 +14,7 @@
 ---
 
 # Publications and models
-1. [Zitrin (2017)](zitrin-2017)
+1. [Zitrin (2017)](#zitrin-2017)
 
 ---
 
