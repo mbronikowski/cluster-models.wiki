@@ -15,6 +15,7 @@
 # Publications and models
 1. [Richard et al. (2021)](#richard-et-al-2021)
 2. [Reionization Lensing Cluster Survey (RELICS)](#Reionization-Lensing-Cluster-Survey-RELICS)
+3. [Zitrin et al. (2011)](#zitrin-et-al-2011)
 
 ---
 
@@ -23,6 +24,10 @@ This model by [Richard et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021A%26
 
 ## Reionization Lensing Cluster Survey (RELICS)
 The cluster was observed as part of the Reionization Lensing Cluster Survey (RELICS) program ([Coe et al. 2019](https://ui.adsabs.harvard.edu/abs/2019ApJ...884...85C/abstract)). Program page [here](https://relics.stsci.edu/), MAST webpage [here](https://archive.stsci.edu/hlsp/relics). Lens models available [here](https://archive.stsci.edu/hlsps/relics/macs0257m23/models/). 
+
+## Zitrin et al. (2011)
+The cluster was studied by [Zitrin et al. (2011)](https://ui.adsabs.harvard.edu/abs/2011MNRAS.410.1939Z). 
+
 
 
 # Additional information
