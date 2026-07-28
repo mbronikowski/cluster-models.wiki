@@ -15,13 +15,15 @@
 
 # Publications and models
 1. [CLASH](#CLASH-Zitrin-et-al-2015)
-
+2. [Zitrin et al. (2011)](#zitrin-et-al-2011)
 ---
 
 
 ## CLASH: Zitrin et al. (2015)
 The cluster was analysed as part of the Cluster Lensing And Supernova survey with Hubble (CLASH) cluster sample. Model download [here](https://archive.stsci.edu/missions/hlsp/clash/macs0744/models/); model description by [Zitrin et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015ApJ...801...44Z/abstract); CLASH website [here](https://www.stsci.edu/~postman/CLASH/for_astronomers.html).
 
+## Zitrin et al. (2011)
+The cluster was studied by [Zitrin et al. (2011)](https://ui.adsabs.harvard.edu/abs/2011MNRAS.410.1939Z). 
 
 # Additional information
 
