@@ -16,7 +16,8 @@
 # Publications and models
 1. [CAnadian NIRISS Unbiased Cluster Survey (CANUCS)](#CAnadian-NIRISS-Unbiased-Cluster-Survey-CANUCS)
 2. [CLASH](#CLASH-Zitrin-et-al-2015)
-3. [Limousin et al. (2010)](#Limousin-et-al-2010)
+3. [Zitrin et al. (2011)](#zitrin-et-al-2011)
+4. [Limousin et al. (2010)](#Limousin-et-al-2010)
 
 ---
 
@@ -29,6 +30,10 @@ The cluster was analysed as part of the Cluster Lensing And Supernova survey wit
 
 ## Limousin et al. (2010)
 The cluster was studied by [Limousin et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010MNRAS.405..777L/abstract).
+
+## Zitrin et al. (2011)
+The cluster was studied by [Zitrin et al. (2011)](https://ui.adsabs.harvard.edu/abs/2011MNRAS.410.1939Z). 
+
 
 # Additional information
 
