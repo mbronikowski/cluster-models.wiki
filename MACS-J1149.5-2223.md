@@ -26,6 +26,7 @@ Image sourced from: [esahubble.org](https://esahubble.org/images/heic1505b/), cr
 4. [Grillo et al. (2016)](#Grillo-et-al-2016)
 5. [Hubble Frontier Fields](#Hubble-Frontier-Fields)
 6. [CLASH](#CLASH-Zitrin-et-al-2015)
+7. [Zitrin et al. (2011)](#zitrin-et-al-2011)
 
 ---
 
@@ -48,6 +49,10 @@ The cluster was observed as part of the [Hubble Frontier Fields](https://outersp
 
 ## CLASH: Zitrin et al. (2015)
 The cluster was analysed as part of the Cluster Lensing And Supernova survey with Hubble (CLASH) cluster sample. Model download [here](https://archive.stsci.edu/missions/hlsp/clash/macs1149/models/); model description by [Zitrin et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015ApJ...801...44Z/abstract); CLASH website [here](https://www.stsci.edu/~postman/CLASH/for_astronomers.html).
+
+
+## Zitrin et al. (2011)
+The cluster was studied by [Zitrin et al. (2011)](https://ui.adsabs.harvard.edu/abs/2011MNRAS.410.1939Z). 
 
 
 # Additional information
