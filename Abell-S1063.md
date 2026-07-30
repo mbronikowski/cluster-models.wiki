@@ -26,7 +26,7 @@
 
 ---
 
-## 
+## Beauchesne et al. (2026)
 [Beauchesne et al. (2026)](https://ui.adsabs.harvard.edu/abs/2026MNRAS.550ag829B/abstract) present multiple lens models for the cluster.
 
 ## Beauchesne et al. (2024)
