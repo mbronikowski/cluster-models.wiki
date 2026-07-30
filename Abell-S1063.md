@@ -14,16 +14,20 @@
 ---
 
 # Publications and models
-1. [Beauchesne et al. (2024)](#Beauchesne-et-al-2024)
-2. [Limousin et al. (2022)](#limousin-et-al-2022)
-3. [Richard et al. (2021)](#Richard-et-al-2021)
-4. [Bergamini et al. (2019)](#Bergamini-et-al-2019)
-5. [Bonamago et al. (2018)](#Bonamago-et-al-2018)
-6. [Caminha et al. (2016)](#Caminha-et-al-2016)
-7. [Hubble Frontier Fields](#hubble-frontier-fields)
-8. [CLASH](#CLASH-Zitrin-et-al-2015)
+1. [Beauchesne et al. (2026)](#Beauchesne-et-al-2026)
+2. [Beauchesne et al. (2024)](#Beauchesne-et-al-2024)
+3. [Limousin et al. (2022)](#limousin-et-al-2022)
+4. [Richard et al. (2021)](#Richard-et-al-2021)
+5. [Bergamini et al. (2019)](#Bergamini-et-al-2019)
+6. [Bonamago et al. (2018)](#Bonamago-et-al-2018)
+7. [Caminha et al. (2016)](#Caminha-et-al-2016)
+8. [Hubble Frontier Fields](#hubble-frontier-fields)
+9. [CLASH](#CLASH-Zitrin-et-al-2015)
 
 ---
+
+## 
+[Beauchesne et al. (2026)](https://ui.adsabs.harvard.edu/abs/2026MNRAS.550ag829B/abstract) present multiple lens models for the cluster.
 
 ## Beauchesne et al. (2024)
 Model by [Beauchesne et al. (2024)](https://ui.adsabs.harvard.edu/abs/2024MNRAS.527.3246B/abstract). Model available for download on Github [here](https://github.com/njzifjoiez/AS1063-model-Beauchesne-2023). The authors also publish a new analysis of the MUSE data cube on [Johan Richard's page](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/).
