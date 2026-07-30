@@ -13,11 +13,16 @@
 ---
 
 # Publications and models
-1. [Richard et al. (2021)](#richard-et-al-2021)
-2. [Reionization Lensing Cluster Survey (RELICS)](#Reionization-Lensing-Cluster-Survey-RELICS)
-3. [Zitrin et al. (2011)](#zitrin-et-al-2011)
+1. [VENUS](#venus)
+2. [Richard et al. (2021)](#richard-et-al-2021)
+3. [Reionization Lensing Cluster Survey (RELICS)](#Reionization-Lensing-Cluster-Survey-RELICS)
+4. [Zitrin et al. (2011)](#zitrin-et-al-2011)
 
 ---
+
+## VENUS
+The Vast Exploration for Nascent, Unexplored Sources (VENUS, [PID: 6882-GO, PI: Fujimoto](https://www.stsci.edu/jwst-program-info/download/jwst/pdf/6882/)) collaboration created two lens models presented by 
+[Nakane et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025arXiv251114483N/abstract).
 
 ## Richard et al. (2021)
 This model by [Richard et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021A%26A...646A..83R/abstract) is based on MUSE observations of the cluster. Model available [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/models/MACS0257/); project page [here](https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/).
