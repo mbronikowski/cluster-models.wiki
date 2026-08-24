@@ -7,7 +7,7 @@
 | **RA**       | 02:57:41.33 |
 | **DEC**       | -22:09:14.40 |
 | **Redshift** | 0.323 |
-| **Alternate names**    | ((Abell 402**; ACT-CL J0257.7-2209; MCXC J0257.6-2209; PSZ1 G210.08-60.96 |
+| **Alternate names**    | **Abell 402**; ACT-CL J0257.7-2209; MCXC J0257.6-2209; PSZ1 G210.08-60.96 |
 | **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=MACS+J0257.6-2209) |
 | **Telescope images**  |  |
 
