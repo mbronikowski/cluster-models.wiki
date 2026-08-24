@@ -8,7 +8,7 @@
 | **DEC**       | -13:36:34.00 |
 | **Redshift** | 0.209 |
 | **Alternate names**    | ACT-CL J0131.8-1336; MCXC J0131.8-1336; RBS 0211; PSZ2 G159.91-73.50 |
-| **Online database links**   | (NED)[https://ned.ipac.caltech.edu/byname?objname=Abell+209]; [SIMBAD}(https://simbad.u-strasbg.fr/simbad/sim-id?Ident=ABELL+209) |
+| **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=Abell+209); [SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=ABELL+209) |
 | **Telescope images**  | |
 ---
 
