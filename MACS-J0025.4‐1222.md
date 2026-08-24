@@ -8,7 +8,7 @@
 | **DEC**       | -12:22:37.1 |
 | **Redshift** | 0.584 |
 | **Alternate names**    | CDGS 37; ACT-CL J0025.4-1222; MCXC J0025.4-1222 |
-| **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=MACS+J0025.4-1222), [SIMBAD](http://simbad.u-strasbg.fr/simbad/sim-id?Ident=CDGS+37 |
+| **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=MACS+J0025.4-1222), [SIMBAD](http://simbad.u-strasbg.fr/simbad/sim-id?Ident=CDGS+37) |
 | **Telescope images**  |  |
 
 ---
