@@ -6,7 +6,7 @@
 | **Cluster Name**  | MACS J0451.9+0006 |
 | **RA**       | 04:51:54.03 |
 | **DEC**       | +00:06:18.1 |
-| **Redshift** | 0.434 |
+| **Redshift** | 0.430 |
 | **Alternate names**    | WHL J045154.0+000618; ACT-CL J0451.9+0006; RX J0451.9+0006 |
 | **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=MACS+J0451.9); [SIMBAD](http://simbad.u-strasbg.fr/simbad/sim-id?Ident=MACS+J0451.9%252B0006) |
 | **Telescope images**  | |
