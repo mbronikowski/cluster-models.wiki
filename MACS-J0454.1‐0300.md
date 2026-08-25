@@ -7,7 +7,7 @@
 | **RA**       | 04:54:11.13 |
 | **DEC**       | -03:00:53.77 |
 | **Redshift** | 0.539 |
-| **Alternate names**    | **MS0451.6-0305**; ACT-CL J0454.2-0300; MCXC J0454.1-0300; PSZ2 G201.50-27.31; PSZ2 0913 |
+| **Alternate names**    | **MS 0451.6-0305**; ACT-CL J0454.2-0300; MCXC J0454.1-0300; PSZ2 G201.50-27.31; PSZ2 0913 |
 | **Online database links**   | [NED](https://ned.ipac.caltech.edu/byname?objname=MS0451.6-0305); [SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=MS0451.6-0305) |
 | **Telescope images**  |  |
 
