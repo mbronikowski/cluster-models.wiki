@@ -1,8 +1,3 @@
-
-![image](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/New_Hubble_view_of_galaxy_cluster_Abell_1689.jpg/621px-New_Hubble_view_of_galaxy_cluster_Abell_1689.jpg)
-
-Image sourced from [Wikimedia](https://commons.wikimedia.org/wiki/File:New_Hubble_view_of_galaxy_cluster_Abell_1689.jpg), originally from [spacetelescope.org](http://www.spacetelescope.org/images/heic1317a/). Credit:  NASA, ESA, the Hubble Heritage Team (STScI/AURA), J. Blakeslee, and H. Ford.
-
 ---
 
 
