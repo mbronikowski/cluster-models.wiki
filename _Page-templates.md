@@ -1,3 +1,5 @@
-## Templates for specific wiki pages
+# This page has moved
 
-[Cluster page template](_Cluster_page_template)
+The cluster-models wiki is now a website: [the cluster-models website](https://mbronikowski.github.io/cluster-models/).
+
+The data are maintained in [the repository](https://github.com/mbronikowski/cluster-models/tree/master/data); see the website for how to contribute.

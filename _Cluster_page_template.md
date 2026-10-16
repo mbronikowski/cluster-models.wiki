@@ -1,39 +1,5 @@
-[Optional: embedded cluster picture. Keep it sufficiently small to limit page size]
+# This page has moved
 
----
+The cluster-models wiki is now a website: [the cluster-models website](https://mbronikowski.github.io/cluster-models/).
 
-
-| **Quick Information**    |  |
-|-------------------|--|
-| **Cluster Name**  | Cluster name |
-| **RA**       | hh:mm:ss.ss |
-| **DEC**       | dd:mm:ss.ss |
-| **Redshift** | 0.00 |
-| **Alternate names**    | Other names found in literature |
-| **Online database links**   | (Link) |
-| **Telescope images**  | Links to databases of images from HST, JWST etc |
-
----
-
-# Publications and models
-1. [Example 1](#example-1)
-2. [Example 2](#example-2)
-3. [Example 3](#example-3)
-
----
-
-## Example 1
-Publication by Example et al. (2024) (link to NASA ADS). Model publicly available at (link to model download). Comment: made using [software], based on the recent JWST observations for the [program name] program.
-
-## Example 2
-Publication by Example et al. (2022) (link to NASA ADS). Model publicly available at (link to model download). Comment: made using [other software], based on [other data].
-
-## Example 3
-Publication by Example et al. (2021) (link to NASA ADS). Model available upon reasonable request to the authors; contact info: [firstname.lastname@example.com](mailto:firstname.lastname@example.com). 
-
-# Additional information
-
-Additional information of interest, such as known strongly lensed SNe discovered in this cluster, ongoing scientific efforts etc.
-
-# Comments & Discussion
-
+The data are maintained in [the repository](https://github.com/mbronikowski/cluster-models/tree/master/data); see the website for how to contribute.
